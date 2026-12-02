@@ -1,0 +1,510 @@
+{
+    "Name": "Kafka",
+    "UpgradeLevel": 0,
+    "ElementTypes": [
+        "Elec"
+    ],
+    "Specialty": {
+        "Id": 3,
+        "Name": "Anómalo"
+    },
+    "Talents": {
+        "1": {
+            "Title": "Rapsodia de ensueños y atavíos",
+            "Description": "El daño de <color=#FFFFFF>disfunción</color> infligido por todos los personajes del equipo aumenta en un 25 %. El daño infligido por <color=#FFFFFF>pico de tensión</color> de Kafka ignora un 15 % de la resistencia a todos los tipos de daño del objetivo. Cuando Kafka ejecuta una <color=#FFFFFF>técnica definitiva</color>, recupera 10 ptos. de Energía.",
+            "Lore": "Quizá tú también te hayas cruzado con ella alguna tarde de sol tibio...\n«¿Un abrigo con solapas de punta? Creo que nunca he comprado uno...»\n«¿Edición limitada de principios de otoño? Entonces me llevo uno también.»\n«Este, este y este también: me los probaré todos.»\n«¡Oh! También tendré que cambiar el guardarropa por uno más grande.»"
+        },
+        "2": {
+            "Title": "Pesadilla entre la bruma",
+            "Description": "En el estado de <color=#FFFFFF>obertura de caza</color>, la Maestría de Anomalía de Kafka aumenta en 35 ptos. y el daño que inflige aumenta en un 25 %. Tras salir del estado de <color=#FFFFFF>obertura de caza</color>, dicho efecto permanece activo durante 20 s.",
+            "Lore": "Capas de bruma, capas de niebla...\nDurante incontables noches, camina sola bajo un paraguas de cuya punta gotean colores vivos, como la pesadilla misma.\n«Se me da bien infundir \"miedo\", aunque... no sé nada sobre el \"miedo\".»"
+        },
+        "3": {
+            "Title": "Gorjeo del ocaso",
+            "Description": "Nivel de <color=#FFFFFF>ataque normal</color>, <color=#FFFFFF>evasión</color>, <color=#FFFFFF>técnica de apoyo</color>, <color=#FFFFFF>técnica especial</color> y <color=#FFFFFF>técnica en cadena</color> +2.",
+            "Lore": "Tristeza, soledad, dominación.\nElegancia, locura, frialdad.\nPero ella parece no oír nada. Desliza las yemas de los dedos por las cuerdas y hace sonar una rapsodia.\n«Esta telaraña es tan frágil que basta un roce para romperla...»\n«Solo puede despedazar cosas aún más frágiles.»\n«Por ejemplo...»\nCuando se rompen los hilos de la telaraña, la música se corta de golpe."
+        },
+        "4": {
+            "Title": "Cacería a la sombra de la luna",
+            "Description": "Cuando el ataque pesado de la <color=#FFFFFF>técnica en cadena</color> de cualquier personaje del equipo golpea a un enemigo afectado simultáneamente por Anomalía de Atributo y por Aturdimiento, Kafka activa <color=#FFFFFF>pico de tensión</color> a dicho enemigo, lo que inflige daño equivalente al 60 % del daño original del efecto de <color=#FFFFFF>disfunción</color>. Este efecto solo puede activarse una vez por enemigo durante un mismo estado de Aturdimiento.",
+            "Lore": "El golpeteo de unas botas altas contra el suelo quiebra toda quietud...\nLuego, un estremecimiento eterno... y la llegada de la pesadilla.\n«Cuando el rastro de la presa desaparece de repente, el cazador debe tener cuidado.»\n«Porque suele ser señal de que los papeles se invierten.»"
+        },
+        "5": {
+            "Title": "Travesía dedicada a la Conclusión",
+            "Description": "Nivel de <color=#FFFFFF>ataque normal</color>, <color=#FFFFFF>evasión</color>, <color=#FFFFFF>técnica de apoyo</color>, <color=#FFFFFF>técnica especial</color> y <color=#FFFFFF>técnica en cadena</color> +2.",
+            "Lore": "Han llegado desde todos los rincones del universo, cada uno con un pasado y unos recuerdos distintos.\nSus caminos han confluido aquí y, desde entonces, pisan el escenario más grandioso de la galaxia para ofrecer al universo su obra más heroica.\n«El camino que recorremos no es nada fácil... Está marcado por el fuego, las cicatrices y la malicia.»\n«Bailaremos juntos y remontaremos la corriente hasta la \"Conclusión\" del universo.»"
+        },
+        "6": {
+            "Title": "Castillo de destinos cruzados",
+            "Description": "Durante una misma activación de <color=#FFFFFF>obertura de caza</color>, Kafka puede ejecutar hasta 6 <color=#FFFFFF>técnicas especiales EX</color> consecutivas. El daño infligido por la <color=#FFFFFF>técnica especial EX: Cacería nocturna - Recitativo</color> y por <color=#FFFFFF>pico de tensión</color> que esta provoca ignora un 30 % de la Defensa del objetivo. Tras la ejecución de la <color=#FFFFFF>técnica definitiva</color> de Kafka, el consumo de Energía de las siguientes 6 ejecuciones de las <color=#FFFFFF>técnicas expeciales EX</color> disminuye a un 50 % del original. Además, la tasa de acumulación de Anomalía de la <color=#FFFFFF>técnica especial EX: Cacería nocturna - Recitativo</color> aumenta en un 45 % adicional. La cantidad de ejecuciones disponibles se reinicia con cada activación.",
+            "Lore": "El camino es largo, y ella lo recorre contemplando el titilar incierto de las estrellas y la sucesión de albas y ocasos.\nEl «destino» no se ve ni se toca y, sin embargo, es incuestionable e inalterable.\n«Elio me ha convencido de que en este mundo no existe el verdadero libre albedrío y que elegir no es más que enumerar todas las posibilidades.»\n«El destino tiene mil rostros, pero ¿por qué... solo nos muestra uno?»"
+        }
+    },
+    "CoreSkill": {
+        "UniqueSkill": {
+            "Title": "Técnica pasiva: Sonata concluyente",
+            "DescriptionByLevel": {
+                "1": "La Maestría de Anomalía de Kafka aumenta en <color=#2BAD00>45</color> ptos. Cuando Kafka ejecuta la técnica especial EX: Cacería nocturna - Recitativo o la técnica especial EX: Cacería nocturna - Aria, recupera 15 ptos. de <color=#FFFFFF>recital improvisado</color>. La cantidad máxima de <color=#FFFFFF>recital improvisado</color> es de 120 ptos.\nCuando un enemigo afectado por Anomalía de Atributo ejecuta un ataque, activa 1 instancia de <color=#FFFFFF>pico de tensión</color>, lo que inflige daño equivalente al 3 % del daño original del efecto de <color=#FFFFFF>disfunción</color> y daño adicional equivalente al <color=#2BAD00>232 %</color> de la Maestría de Anomalía de Kafka. Este efecto puede activarse un máximo de una vez cada 10 s por cada enemigo.\nTodo el daño infligido por Kafka con <color=#FFFFFF>pico de tensión</color> se considera daño de <color=#FFFFFF>disfunción</color>. Al activar <color=#FFFFFF>pico de tensión</color>, se registra el daño de esa instancia y el efecto rebota contra los enemigos cercanos hasta 3 veces. El daño de <color=#FFFFFF>disfunción</color> de cada rebote se reduce en un 50 % respecto al daño anterior.\nCuando un personaje del equipo inflige daño de disfunción a un objetivo que no está afectado por Aturdimiento, el cálculo del daño de dicha instancia de disfunción incluye un bono de multiplicador de vulnerabilidad de Aturdimiento especial del <color=#2BAD00>18 %</color> adicional.\nSi el objetivo está afectado por Aturdimiento y su multiplicador de vulnerabilidad de Aturdimiento no supera el <color=#2BAD00>{CAL:0.18+1,100,2} %</color>, se usa una tasa del <color=#2BAD00>{CAL:0.18+1,100,2} %</color> para calcular dicho daño de disfunción.",
+                "2": "La Maestría de Anomalía de Kafka aumenta en <color=#2BAD00>53</color> ptos. Cuando Kafka ejecuta la técnica especial EX: Cacería nocturna - Recitativo o la técnica especial EX: Cacería nocturna - Aria, recupera 15 ptos. de <color=#FFFFFF>recital improvisado</color>. La cantidad máxima de <color=#FFFFFF>recital improvisado</color> es de 120 ptos.\nCuando un enemigo afectado por Anomalía de Atributo ejecuta un ataque, activa 1 instancia de <color=#FFFFFF>pico de tensión</color>, lo que inflige daño equivalente al 3 % del daño original del efecto de <color=#FFFFFF>disfunción</color> y daño adicional equivalente al <color=#2BAD00>270 %</color> de la Maestría de Anomalía de Kafka. Este efecto puede activarse un máximo de una vez cada 10 s por cada enemigo.\nTodo el daño infligido por Kafka con <color=#FFFFFF>pico de tensión</color> se considera daño de <color=#FFFFFF>disfunción</color>. Al activar <color=#FFFFFF>pico de tensión</color>, se registra el daño de esa instancia y el efecto rebota contra los enemigos cercanos hasta 3 veces. El daño de <color=#FFFFFF>disfunción</color> de cada rebote se reduce en un 50 % respecto al daño anterior.\nCuando un personaje del equipo inflige daño de disfunción a un objetivo que no está afectado por Aturdimiento, el cálculo del daño de dicha instancia de disfunción incluye un bono de multiplicador de vulnerabilidad de Aturdimiento especial del <color=#2BAD00>20 %</color> adicional.\nSi el objetivo está afectado por Aturdimiento y su multiplicador de vulnerabilidad de Aturdimiento no supera el <color=#2BAD00>{CAL:0.2+1,100,2} %</color>, se usa una tasa del <color=#2BAD00>{CAL:0.2+1,100,2} %</color> para calcular dicho daño de disfunción.",
+                "3": "La Maestría de Anomalía de Kafka aumenta en <color=#2BAD00>60</color> ptos. Cuando Kafka ejecuta la técnica especial EX: Cacería nocturna - Recitativo o la técnica especial EX: Cacería nocturna - Aria, recupera 15 ptos. de <color=#FFFFFF>recital improvisado</color>. La cantidad máxima de <color=#FFFFFF>recital improvisado</color> es de 120 ptos.\nCuando un enemigo afectado por Anomalía de Atributo ejecuta un ataque, activa 1 instancia de <color=#FFFFFF>pico de tensión</color>, lo que inflige daño equivalente al 3 % del daño original del efecto de <color=#FFFFFF>disfunción</color> y daño adicional equivalente al <color=#2BAD00>308 %</color> de la Maestría de Anomalía de Kafka. Este efecto puede activarse un máximo de una vez cada 10 s por cada enemigo.\nTodo el daño infligido por Kafka con <color=#FFFFFF>pico de tensión</color> se considera daño de <color=#FFFFFF>disfunción</color>. Al activar <color=#FFFFFF>pico de tensión</color>, se registra el daño de esa instancia y el efecto rebota contra los enemigos cercanos hasta 3 veces. El daño de <color=#FFFFFF>disfunción</color> de cada rebote se reduce en un 50 % respecto al daño anterior.\nCuando un personaje del equipo inflige daño de disfunción a un objetivo que no está afectado por Aturdimiento, el cálculo del daño de dicha instancia de disfunción incluye un bono de multiplicador de vulnerabilidad de Aturdimiento especial del <color=#2BAD00>23 %</color> adicional.\nSi el objetivo está afectado por Aturdimiento y su multiplicador de vulnerabilidad de Aturdimiento no supera el <color=#2BAD00>{CAL:0.23+1,100,2} %</color>, se usa una tasa del <color=#2BAD00>{CAL:0.23+1,100,2} %</color> para calcular dicho daño de disfunción.",
+                "4": "La Maestría de Anomalía de Kafka aumenta en <color=#2BAD00>68</color> ptos. Cuando Kafka ejecuta la técnica especial EX: Cacería nocturna - Recitativo o la técnica especial EX: Cacería nocturna - Aria, recupera 15 ptos. de <color=#FFFFFF>recital improvisado</color>. La cantidad máxima de <color=#FFFFFF>recital improvisado</color> es de 120 ptos.\nCuando un enemigo afectado por Anomalía de Atributo ejecuta un ataque, activa 1 instancia de <color=#FFFFFF>pico de tensión</color>, lo que inflige daño equivalente al 3 % del daño original del efecto de <color=#FFFFFF>disfunción</color> y daño adicional equivalente al <color=#2BAD00>346 %</color> de la Maestría de Anomalía de Kafka. Este efecto puede activarse un máximo de una vez cada 10 s por cada enemigo.\nTodo el daño infligido por Kafka con <color=#FFFFFF>pico de tensión</color> se considera daño de <color=#FFFFFF>disfunción</color>. Al activar <color=#FFFFFF>pico de tensión</color>, se registra el daño de esa instancia y el efecto rebota contra los enemigos cercanos hasta 3 veces. El daño de <color=#FFFFFF>disfunción</color> de cada rebote se reduce en un 50 % respecto al daño anterior.\nCuando un personaje del equipo inflige daño de disfunción a un objetivo que no está afectado por Aturdimiento, el cálculo del daño de dicha instancia de disfunción incluye un bono de multiplicador de vulnerabilidad de Aturdimiento especial del <color=#2BAD00>26 %</color> adicional.\nSi el objetivo está afectado por Aturdimiento y su multiplicador de vulnerabilidad de Aturdimiento no supera el <color=#2BAD00>{CAL:0.26+1,100,2} %</color>, se usa una tasa del <color=#2BAD00>{CAL:0.26+1,100,2} %</color> para calcular dicho daño de disfunción.",
+                "5": "La Maestría de Anomalía de Kafka aumenta en <color=#2BAD00>75</color> ptos. Cuando Kafka ejecuta la técnica especial EX: Cacería nocturna - Recitativo o la técnica especial EX: Cacería nocturna - Aria, recupera 15 ptos. de <color=#FFFFFF>recital improvisado</color>. La cantidad máxima de <color=#FFFFFF>recital improvisado</color> es de 120 ptos.\nCuando un enemigo afectado por Anomalía de Atributo ejecuta un ataque, activa 1 instancia de <color=#FFFFFF>pico de tensión</color>, lo que inflige daño equivalente al 3 % del daño original del efecto de <color=#FFFFFF>disfunción</color> y daño adicional equivalente al <color=#2BAD00>384 %</color> de la Maestría de Anomalía de Kafka. Este efecto puede activarse un máximo de una vez cada 10 s por cada enemigo.\nTodo el daño infligido por Kafka con <color=#FFFFFF>pico de tensión</color> se considera daño de <color=#FFFFFF>disfunción</color>. Al activar <color=#FFFFFF>pico de tensión</color>, se registra el daño de esa instancia y el efecto rebota contra los enemigos cercanos hasta 3 veces. El daño de <color=#FFFFFF>disfunción</color> de cada rebote se reduce en un 50 % respecto al daño anterior.\nCuando un personaje del equipo inflige daño de disfunción a un objetivo que no está afectado por Aturdimiento, el cálculo del daño de dicha instancia de disfunción incluye un bono de multiplicador de vulnerabilidad de Aturdimiento especial del <color=#2BAD00>29 %</color> adicional.\nSi el objetivo está afectado por Aturdimiento y su multiplicador de vulnerabilidad de Aturdimiento no supera el <color=#2BAD00>{CAL:0.29+1,100,2} %</color>, se usa una tasa del <color=#2BAD00>{CAL:0.29+1,100,2} %</color> para calcular dicho daño de disfunción.",
+                "6": "La Maestría de Anomalía de Kafka aumenta en <color=#2BAD00>83</color> ptos. Cuando Kafka ejecuta la técnica especial EX: Cacería nocturna - Recitativo o la técnica especial EX: Cacería nocturna - Aria, recupera 15 ptos. de <color=#FFFFFF>recital improvisado</color>. La cantidad máxima de <color=#FFFFFF>recital improvisado</color> es de 120 ptos.\nCuando un enemigo afectado por Anomalía de Atributo ejecuta un ataque, activa 1 instancia de <color=#FFFFFF>pico de tensión</color>, lo que inflige daño equivalente al 3 % del daño original del efecto de <color=#FFFFFF>disfunción</color> y daño adicional equivalente al <color=#2BAD00>422 %</color> de la Maestría de Anomalía de Kafka. Este efecto puede activarse un máximo de una vez cada 10 s por cada enemigo.\nTodo el daño infligido por Kafka con <color=#FFFFFF>pico de tensión</color> se considera daño de <color=#FFFFFF>disfunción</color>. Al activar <color=#FFFFFF>pico de tensión</color>, se registra el daño de esa instancia y el efecto rebota contra los enemigos cercanos hasta 3 veces. El daño de <color=#FFFFFF>disfunción</color> de cada rebote se reduce en un 50 % respecto al daño anterior.\nCuando un personaje del equipo inflige daño de disfunción a un objetivo que no está afectado por Aturdimiento, el cálculo del daño de dicha instancia de disfunción incluye un bono de multiplicador de vulnerabilidad de Aturdimiento especial del <color=#2BAD00>32 %</color> adicional.\nSi el objetivo está afectado por Aturdimiento y su multiplicador de vulnerabilidad de Aturdimiento no supera el <color=#2BAD00>{CAL:0.32+1,100,2} %</color>, se usa una tasa del <color=#2BAD00>{CAL:0.32+1,100,2} %</color> para calcular dicho daño de disfunción.",
+                "7": "La Maestría de Anomalía de Kafka aumenta en <color=#2BAD00>90</color> ptos. Cuando Kafka ejecuta la técnica especial EX: Cacería nocturna - Recitativo o la técnica especial EX: Cacería nocturna - Aria, recupera 15 ptos. de <color=#FFFFFF>recital improvisado</color>. La cantidad máxima de <color=#FFFFFF>recital improvisado</color> es de 120 ptos.\nCuando un enemigo afectado por Anomalía de Atributo ejecuta un ataque, activa 1 instancia de <color=#FFFFFF>pico de tensión</color>, lo que inflige daño equivalente al 3 % del daño original del efecto de <color=#FFFFFF>disfunción</color> y daño adicional equivalente al <color=#2BAD00>460 %</color> de la Maestría de Anomalía de Kafka. Este efecto puede activarse un máximo de una vez cada 10 s por cada enemigo.\nTodo el daño infligido por Kafka con <color=#FFFFFF>pico de tensión</color> se considera daño de <color=#FFFFFF>disfunción</color>. Al activar <color=#FFFFFF>pico de tensión</color>, se registra el daño de esa instancia y el efecto rebota contra los enemigos cercanos hasta 3 veces. El daño de <color=#FFFFFF>disfunción</color> de cada rebote se reduce en un 50 % respecto al daño anterior.\nCuando un personaje del equipo inflige daño de disfunción a un objetivo que no está afectado por Aturdimiento, el cálculo del daño de dicha instancia de disfunción incluye un bono de multiplicador de vulnerabilidad de Aturdimiento especial del <color=#2BAD00>35 %</color> adicional.\nSi el objetivo está afectado por Aturdimiento y su multiplicador de vulnerabilidad de Aturdimiento no supera el <color=#2BAD00>{CAL:0.35+1,100,2} %</color>, se usa una tasa del <color=#2BAD00>{CAL:0.35+1,100,2} %</color> para calcular dicho daño de disfunción."
+            }
+        },
+        "MathSkill": {
+            "Title": "Técnica adicional: La clemencia no es perdón",
+            "Description": "Cuando en el equipo hay un personaje <color=#FFFFFF>auxiliar</color> u otro personaje <color=#FFFFFF>anómalo</color>:\nCuando Kafka aplica el efecto de <color=#2EB6FF>electrochoque</color> a un enemigo, la duración de dicho efecto aumenta en 3 s. La duración máxima de la <color=#2EB6FF>Anomalía eléctrica</color> aumentada por el ataque normal: Eco discordante puede llegar hasta un nuevo máximo de 13 s.\nAl entrar en combate o cuando otro personaje del equipo provoca Anomalía de Atributo a un enemigo, si la Recuperación de Energía inicial de Kafka es superior a 1.2 ptos., por cada 0.12 ptos. por encima de ese umbral, su Tasa de Anomalía aumenta en 10 ptos. durante 30 s, hasta un máximo de 140 ptos. La duración se reinicia con cada activación."
+        },
+        "AwakenAbility": {},
+        "BaseProps": [
+            {
+                "31201": 0,
+                "12101": 0
+            },
+            {
+                "31201": 18,
+                "12101": 0
+            },
+            {
+                "31201": 18,
+                "12101": 25
+            },
+            {
+                "31201": 36,
+                "12101": 25
+            },
+            {
+                "31201": 36,
+                "12101": 50
+            },
+            {
+                "31201": 54,
+                "12101": 50
+            },
+            {
+                "31201": 54,
+                "12101": 75
+            }
+        ]
+    },
+    "Terms": {
+        "1000050": {
+            "Title": "Pico de tensión",
+            "Description": "Cuando el cuarto movimiento del <color=#FFFFFF>ataque normal</color> o el último movimiento de la <color=#FFFFFF>técnica especial EX: Cacería nocturna - Recitativo</color> golpea a un enemigo afectado por Anomalía de Atributo, o cuando un enemigo afectado por Anomalía de Atributo ejecuta un ataque, activa <color=#FFFFFF>pico de tensión</color>.\n<color=#FFFFFF>Pico de tensión</color> inflige daño de <color=#FFFFFF>disfunción</color> con un multiplicador en función de la Maestría de Anomalía de Kafka. Puede rebotar contra los enemigos cercanos hasta 3 veces, y el daño se reduce con cada rebote.",
+            "Source": "Técnica pasiva: Sonata concluyente"
+        },
+        "1000044": {
+            "Title": "Recital improvisado",
+            "Description": "Cuando Kafka ejecuta una <color=#FFFFFF>técnica especial EX</color>, obtiene <color=#FFFFFF>recital improvisado</color>.\nLa cantidad máxima de <color=#FFFFFF>recital improvisado</color> es de 120 ptos. Al contar con al menos 90 ptos., mantén pulsado <IconMap:Icon_Normal> para consumir 90 ptos. y ejecutar el <color=#FFFFFF>ataque normal: Eco discordante</color>.",
+            "Source": "Técnica pasiva: Sonata concluyente"
+        },
+        "1000045": {
+            "Title": "Obertura de caza",
+            "Description": "Tras la ejecución de la <color=#FFFFFF>técnica especial: Cacería nocturna</color>, Kafka entra en el estado de <color=#FFFFFF>obertura de caza</color>.\nPulsa <IconMap:Icon_Normal> para ejecutar la <color=#FFFFFF>técnica especial EX: Cacería nocturna - Recitativo</color>.\nPulsa <IconMap:Icon_SpecialReady> para ejecutar la <color=#FFFFFF>técnica especial EX: Cacería nocturna - Aria</color>.\nPulsa <IconMap:Icon_Evade> para salir de este estado.",
+            "Source": "Técnica especial: Cacería nocturna - Delirio"
+        }
+    },
+    "SkillDescriptions": {
+        "0": {
+            "165100001": {
+                "Title": "Ataque normal: Tortura",
+                "Description": "Pulsa <IconMap:Icon_Normal> para usarlo.\nEjecuta hasta cuatro movimientos de ataque hacia delante, lo que inflige <color=#2EB6FF>daño eléctrico</color>.\nCuando el último ataque del cuarto movimiento golpea a un enemigo afectado por Anomalía de Atributo, activa 1 instancia de <Term:1000050>pico de tensión</Term>, lo que inflige daño equivalente al 1 % del daño original del efecto de <color=#FFFFFF>disfunción</color> y daño adicional equivalente al <color=#2BAD00>{CAL:110+AvatarSkillLevel(0)*10,1,2} %</color> de la Maestría de Anomalía de Kafka.\nDurante el tercer y el cuarto movimiento de ataque, el nivel de resistencia a interrupción aumenta."
+            },
+            "165100002": {
+                "Title": "Ataque normal: Eco discordante",
+                "Description": "Al contar con no menos de 90 ptos. de <Term:1000044>recital improvisado</Term>, consume 90 ptos. de <color=#FFFFFF>recital improvisado</color> y mantén pulsado <IconMap:Icon_Normal> para usarlo.\nInflige una gran cantidad de <color=#2EB6FF>daño eléctrico</color> a los enemigos en el área de delante.\nCuando el último movimiento de la habilidad golpea a un enemigo afectado por <color=#2EB6FF>Anomalía eléctrica</color>, no provoca Anomalía de Atributo y extiende la duración de la <color=#2EB6FF>Anomalía eléctrica</color> en 3 s, hasta un máximo de 10 s.\nCuando el último movimiento de la habilidad golpea a un enemigo afectado por Anomalía de Atributo, activa un efecto especial de <color=#FFFFFF>disfunción</color> llamado <color=#FFFFFF>disfunción polarizada</color>, lo que inflige al objetivo daño equivalente al 25 % del daño original del efecto de <color=#FFFFFF>disfunción</color> y un daño adicional equivalente al <color=#2BAD00>{CAL:14.2+AvatarSkillLevel(0)*1.15,100,2} %</color> de la Maestría de Anomalía de Kafka. La <color=#FFFFFF>disfunción polarizada</color> no elimina la Anomalía de Atributo del objetivo.\nDurante la ejecución de la habilidad, el personaje se vuelve invulnerable."
+            },
+            "165100015": {
+                "Title": "Ataque normal: Tortura"
+            },
+            "165100016": {
+                "Description": "Multiplicador de daño de 1.er golpe",
+                "Param": "{Skill:1651001, Prop:1001}"
+            },
+            "165100017": {
+                "Description": "Multiplicador de daño de 2.º golpe",
+                "Param": "{Skill:1651002, Prop:1001}"
+            },
+            "165100018": {
+                "Description": "Multiplicador de daño de 3.er golpe",
+                "Param": "{Skill:1651003, Prop:1001}"
+            },
+            "165100019": {
+                "Description": "Multiplicador de daño de 4.º golpe",
+                "Param": "{Skill:1651004, Prop:1001}"
+            },
+            "165100020": {
+                "Description": "Multiplicador de Aturdimiento de 1.er golpe",
+                "Param": "{Skill:1651001, Prop:1002}"
+            },
+            "165100021": {
+                "Description": "Multiplicador de Aturdimiento de 2.º golpe",
+                "Param": "{Skill:1651002, Prop:1002}"
+            },
+            "165100022": {
+                "Description": "Multiplicador de Aturdimiento de 3.er golpe",
+                "Param": "{Skill:1651003, Prop:1002}"
+            },
+            "165100023": {
+                "Description": "Multiplicador de Aturdimiento de 4.º golpe",
+                "Param": "{Skill:1651004, Prop:1002}"
+            },
+            "165100024": {
+                "Description": "Multiplicador de daño adicional",
+                "Param": "{CAL:110+AvatarSkillLevel(0)*10,1,2} %"
+            },
+            "165100025": {
+                "Title": "Ataque normal: Eco discordante"
+            },
+            "165100026": {
+                "Description": "Multiplicador de daño",
+                "Param": "{Skill:1651005, Prop:1001}"
+            },
+            "165100027": {
+                "Description": "Multiplicador de Aturdimiento",
+                "Param": "{Skill:1651005, Prop:1002}"
+            },
+            "165100028": {
+                "Description": "Multiplicador de daño adicional",
+                "Param": "{CAL:14.2+AvatarSkillLevel(0)*1.15,100,2} %"
+            }
+        },
+        "1": {
+            "165100003": {
+                "Title": "Técnica especial: Cacería nocturna",
+                "Description": "Pulsa <IconMap:Icon_Special> para usarla.\nEjecuta un corte hacia delante, lo que inflige <color=#2EB6FF>daño eléctrico</color>.\nDurante la ejecución de la habilidad, su nivel de resistencia a interrupción aumenta."
+            },
+            "165100004": {
+                "Title": "Técnica especial: Cacería nocturna - Delirio",
+                "Description": "Al contar con Energía suficiente, pulsa <IconMap:Icon_SpecialReady> para usarla.\nEjecuta un corte hacia delante, lo que inflige <color=#2EB6FF>daño eléctrico</color>.\nEntra en el estado de obertura de caza. En el estado de obertura de caza, puede ejecutar consecutivamente la <color=#FFFFFF>técnica especial EX: Cacería nocturna - Recitativo</color> o la <color=#FFFFFF>técnica especial EX: Cacería nocturna - Aria</color>.\nEn el estado de obertura de caza, pulsa <IconMap:Icon_Evade> o permanece inmóvil para salir del estado. Al salir de una de estas dos formas sin haber ejecutado ninguna técnica especial EX durante el estado actual, consume 20 ptos. de Energía.\nDurante la ejecución de la habilidad, el personaje se vuelve invulnerable."
+            },
+            "165100005": {
+                "Title": "Técnica especial EX: Cacería nocturna - Recitativo",
+                "Description": "En el estado de <Term:1000045>obertura de caza</Term>, pulsa <IconMap:Icon_Normal> para usarla.\nConsume Energía y ejecuta un corte hacia delante, lo que inflige <color=#2EB6FF>daño eléctrico</color>.\nDurante cada activación de obertura de caza, puede ejecutar hasta 3 rondas consecutivas de técnicas especiales EX. Al mantener pulsado, ejecuta de forma anticipada la ronda final de la técnica especial EX: Cacería nocturna - Recitativo.\nCuando el último movimiento de la habilidad golpea a un enemigo afectado por Anomalía de Atributo, activa 1 instancia de <Term:1000050>pico de tensión</Term>, lo que inflige daño equivalente al 15 % del daño original del efecto de <color=#FFFFFF>disfunción</color> y daño adicional equivalente al <color=#2BAD00>{CAL:1040+AvatarSkillLevel(1)*80,1,2} %</color> de la Maestría de Anomalía de Kafka.\nCuando el último movimiento de la habilidad golpea a un enemigo afectado por <color=#2EB6FF>Anomalía eléctrica</color>, no provoca Anomalía de Atributo.\nDurante la ejecución de la habilidad, el personaje se vuelve invulnerable."
+            },
+            "165100006": {
+                "Title": "Técnica especial EX: Cacería nocturna - Aria",
+                "Description": "En el estado de <Term:1000045>obertura de caza</Term>, pulsa <IconMap:Icon_SpecialReady> para usarla.\nConsume Energía y dispara hacia delante, lo que inflige <color=#2EB6FF>daño eléctrico</color>.\nDurante cada activación de obertura de caza, puede ejecutar hasta 3 rondas consecutivas de técnicas especiales EX. Al mantener pulsado, ejecuta de forma anticipada la última ronda de la técnica especial EX: Cacería nocturna - Aria.\nAl golpear a un enemigo que no está afectado por <color=#2EB6FF>Anomalía eléctrica</color> con la habilidad, la tasa de acumulación de Anomalía de Atributo aumenta en un 50 %.\nDurante la ejecución de la habilidad, el personaje se vuelve invulnerable."
+            },
+            "165100029": {
+                "Title": "Técnica especial: Cacería nocturna"
+            },
+            "165100030": {
+                "Description": "Multiplicador de daño",
+                "Param": "{Skill:1651006, Prop:1001}"
+            },
+            "165100031": {
+                "Description": "Multiplicador de Aturdimiento",
+                "Param": "{Skill:1651006, Prop:1002}"
+            },
+            "165100032": {
+                "Title": "Técnica especial: Cacería nocturna - Delirio"
+            },
+            "165100033": {
+                "Description": "Multiplicador de daño",
+                "Param": "{Skill:1651007, Prop:1001}"
+            },
+            "165100034": {
+                "Description": "Multiplicador de Aturdimiento",
+                "Param": "{Skill:1651007, Prop:1002}"
+            },
+            "165100035": {
+                "Title": "Técnica especial EX: Cacería nocturna - Recitativo"
+            },
+            "165100036": {
+                "Description": "Multiplicador de daño",
+                "Param": "{Skill:1651008, Prop:1001}"
+            },
+            "165100037": {
+                "Description": "Multiplicador de Aturdimiento",
+                "Param": "{Skill:1651008, Prop:1002}"
+            },
+            "165100038": {
+                "Description": "Multiplicador de daño de la ronda final",
+                "Param": "{{Skill:1651008, Prop:1001} + {Skill:1651019, Prop:1001}}"
+            },
+            "165100039": {
+                "Description": "Multiplicador de Aturdimiento de la ronda final",
+                "Param": "{{Skill:1651008, Prop:1002} + {Skill:1651019, Prop:1002}}"
+            },
+            "165100040": {
+                "Description": "Consumo de Energía de Cacería nocturna - Recitativo",
+                "Param": "20 ptos."
+            },
+            "165100041": {
+                "Description": "Multiplicador de daño adicional",
+                "Param": "{CAL:1040+AvatarSkillLevel(1)*80,1,2} %"
+            },
+            "165100042": {
+                "Title": "Técnica especial EX: Cacería nocturna - Aria"
+            },
+            "165100043": {
+                "Description": "Multiplicador de daño",
+                "Param": "{Skill:1651009, Prop:1001}"
+            },
+            "165100044": {
+                "Description": "Multiplicador de Aturdimiento",
+                "Param": "{Skill:1651009, Prop:1002}"
+            },
+            "165100045": {
+                "Description": "Multiplicador de daño de la ronda final",
+                "Param": "{{Skill:1651009, Prop:1001} + {Skill:1651020, Prop:1001}}"
+            },
+            "165100046": {
+                "Description": "Multiplicador de Aturdimiento de la ronda final",
+                "Param": "{{Skill:1651009, Prop:1002} + {Skill:1651020, Prop:1002}}"
+            },
+            "165100047": {
+                "Description": "Consumo de Energía de Cacería nocturna - Aria",
+                "Param": "20 ptos."
+            }
+        },
+        "2": {
+            "165100007": {
+                "Title": "Evasión: Persecución sombría",
+                "Description": "Pulsa <IconMap:Icon_Evade> para usarla.\nEjecuta un rápido esprint evasivo.\nDurante la ejecución de la habilidad, el personaje se vuelve invulnerable."
+            },
+            "165100008": {
+                "Title": "Ataque rápido: Saqueo",
+                "Description": "Durante una evasión, pulsa <IconMap:Icon_Normal> para usarlo.\nEjecuta un ataque hacia delante, lo que inflige <color=#2EB6FF>daño eléctrico</color>."
+            },
+            "165100009": {
+                "Title": "Contraataque: Efimeral",
+                "Description": "Al activar una <color=#FFFFFF>evasión perfecta</color>, pulsa <IconMap:Icon_Normal> para usarla.\nEjecuta un rápido corte hacia delante, lo que inflige <color=#2EB6FF>daño eléctrico</color>.\nDurante la ejecución de la habilidad, el personaje se vuelve invulnerable."
+            },
+            "165100048": {
+                "Title": "Ataque rápido: Saqueo"
+            },
+            "165100049": {
+                "Description": "Multiplicador de daño",
+                "Param": "{Skill:1651010, Prop:1001}"
+            },
+            "165100050": {
+                "Description": "Multiplicador de Aturdimiento",
+                "Param": "{Skill:1651010, Prop:1002}"
+            },
+            "165100051": {
+                "Title": "Contraataque: Efimeral"
+            },
+            "165100052": {
+                "Description": "Multiplicador de daño",
+                "Param": "{Skill:1651011, Prop:1001}"
+            },
+            "165100053": {
+                "Description": "Multiplicador de Aturdimiento",
+                "Param": "{Skill:1651011, Prop:1002}"
+            }
+        },
+        "3": {
+            "165100010": {
+                "Title": "Técnica en cadena: Concierto del claro de luna",
+                "Description": "Elige el avatar de personaje correspondiente al activar una <color=#FFFFFF>técnica en cadena</color> para usarla.\nEjecuta varios ataques hacia delante, lo que inflige una gran cantidad de <color=#2EB6FF>daño eléctrico</color>.\nDurante la ejecución de la habilidad, el personaje se vuelve invulnerable."
+            },
+            "165100011": {
+                "Title": "Técnica definitiva: Réquiem al ayer",
+                "Description": "Cuando los dB llegan a su nivel <color=#FFFFFF>máximo</color>, pulsa <IconMap:Icon_UltimateReady> para usarla.\nProvoca una explosión en un área grande frente a ella, lo que inflige una gran cantidad de <color=#2EB6FF>daño eléctrico</color>.\nCuando el último movimiento de la habilidad golpea a un enemigo afectado por Anomalía de Atributo, activa un efecto especial de <color=#FFFFFF>disfunción</color> llamado <color=#FFFFFF>disfunción polarizada</color>, lo que inflige al objetivo daño equivalente al 25 % del daño del efecto original de <color=#FFFFFF>disfunción</color> y daño adicional equivalente al <color=#2BAD00>{CAL:14.2+AvatarSkillLevel(3)*1.15,100,2} %</color> de la Maestría de Anomalía de Kafka. La <color=#FFFFFF>disfunción polarizada</color> no elimina la Anomalía de Atributo del objetivo.\nDurante la ejecución de la habilidad, el personaje se vuelve invulnerable."
+            },
+            "165100054": {
+                "Title": "Técnica en cadena: Concierto del claro de luna"
+            },
+            "165100055": {
+                "Description": "Multiplicador de daño",
+                "Param": "{Skill:1651012, Prop:1001}"
+            },
+            "165100056": {
+                "Description": "Multiplicador de Aturdimiento",
+                "Param": "{Skill:1651012, Prop:1002}"
+            },
+            "165100057": {
+                "Title": "Técnica definitiva: Réquiem al ayer"
+            },
+            "165100058": {
+                "Description": "Multiplicador de daño",
+                "Param": "{Skill:1651013, Prop:1001}"
+            },
+            "165100059": {
+                "Description": "Multiplicador de Aturdimiento",
+                "Param": "{Skill:1651013, Prop:1002}"
+            },
+            "165100060": {
+                "Description": "Multiplicador de daño adicional",
+                "Param": "{CAL:14.2+AvatarSkillLevel(3)*1.15,100,2} %"
+            }
+        },
+        "6": {
+            "165100012": {
+                "Title": "Apoyo rápido: Caricia",
+                "Description": "Cuando el personaje activo es lanzado por los aires, pulsa <IconMap:Icon_Switch> para usarlo.\nEjecuta un rápido corte hacia delante, lo que inflige <color=#2EB6FF>daño eléctrico</color>.\nDurante la ejecución de la habilidad, el personaje se vuelve invulnerable."
+            },
+            "165100013": {
+                "Title": "Apoyo defensivo: Dominación",
+                "Description": "Pulsa <IconMap:Icon_Switch> para usarlo cuando el personaje en el campo de batalla esté a punto de recibir un ataque.\nBloquea el ataque enemigo, lo que provoca una gran cantidad de Aturdimiento.\nDurante la ejecución de la habilidad, el personaje se vuelve invulnerable."
+            },
+            "165100014": {
+                "Title": "Ataque sucesivo: Monólogo",
+                "Description": "Tras ejecutar un <color=#FFFFFF>apoyo defensivo</color>, pulsa <IconMap:Icon_Normal> para usarlo.\nDispara contra el enemigo mientras lo rodea. A continuación, ejecuta un corte definitivo, lo que inflige <color=#2EB6FF>daño eléctrico</color>.\nDurante la ejecución de la habilidad, el personaje se vuelve invulnerable."
+            },
+            "165100061": {
+                "Title": "Apoyo rápido: Caricia"
+            },
+            "165100062": {
+                "Description": "Multiplicador de daño",
+                "Param": "{Skill:1651014, Prop:1001}"
+            },
+            "165100063": {
+                "Description": "Multiplicador de Aturdimiento",
+                "Param": "{Skill:1651014, Prop:1002}"
+            },
+            "165100064": {
+                "Title": "Apoyo defensivo: Dominación"
+            },
+            "165100065": {
+                "Description": "Multiplicador de Aturdimiento defensivo ligero",
+                "Param": "{Skill:1651015, Prop:1002}"
+            },
+            "165100066": {
+                "Description": "Multiplicador de Aturdimiento defensivo fuerte",
+                "Param": "{Skill:1651016, Prop:1002}"
+            },
+            "165100067": {
+                "Description": "Multiplicador de Aturdimiento defensivo continuo",
+                "Param": "{Skill:1651017, Prop:1002}"
+            },
+            "165100068": {
+                "Title": "Ataque sucesivo: Monólogo"
+            },
+            "165100069": {
+                "Description": "Multiplicador de daño",
+                "Param": "{Skill:1651018, Prop:1001}"
+            },
+            "165100070": {
+                "Description": "Multiplicador de Aturdimiento",
+                "Param": "{Skill:1651018, Prop:1002}"
+            }
+        }
+    },
+    "Skills": {
+        "1651001": {
+            "DamageValue": 7010,
+            "DamageGrowth": 640,
+            "DazeValue": 3860,
+            "DazeGrowth": 180
+        },
+        "1651002": {
+            "DamageValue": 8680,
+            "DamageGrowth": 790,
+            "DazeValue": 5390,
+            "DazeGrowth": 250
+        },
+        "1651003": {
+            "DamageValue": 15690,
+            "DamageGrowth": 1430,
+            "DazeValue": 9250,
+            "DazeGrowth": 430
+        },
+        "1651004": {
+            "DamageValue": 40830,
+            "DamageGrowth": 3720,
+            "DazeValue": 25150,
+            "DazeGrowth": 1150
+        },
+        "1651005": {
+            "DamageValue": 107340,
+            "DamageGrowth": 9760,
+            "DazeValue": 29340,
+            "DazeGrowth": 1340
+        },
+        "1651006": {
+            "DamageValue": 3270,
+            "DamageGrowth": 300,
+            "DazeValue": 2570,
+            "DazeGrowth": 120
+        },
+        "1651007": {
+            "DamageValue": 10270,
+            "DamageGrowth": 940,
+            "DazeValue": 5650,
+            "DazeGrowth": 260
+        },
+        "1651008": {
+            "DamageValue": 41900,
+            "DamageGrowth": 3810,
+            "DazeValue": 17990,
+            "DazeGrowth": 820
+        },
+        "1651009": {
+            "DamageValue": 23810,
+            "DamageGrowth": 2170,
+            "DazeValue": 18710,
+            "DazeGrowth": 860
+        },
+        "1651010": {
+            "DamageValue": 10040,
+            "DamageGrowth": 920,
+            "DazeValue": 3950,
+            "DazeGrowth": 180
+        },
+        "1651011": {
+            "DamageValue": 32510,
+            "DamageGrowth": 2960,
+            "DazeValue": 22190,
+            "DazeGrowth": 1010
+        },
+        "1651012": {
+            "DamageValue": 106950,
+            "DamageGrowth": 9730,
+            "DazeValue": 32830,
+            "DazeGrowth": 1500
+        },
+        "1651013": {
+            "DamageValue": 199510,
+            "DamageGrowth": 18140,
+            "DazeValue": 15410,
+            "DazeGrowth": 710
+        },
+        "1651014": {
+            "DamageValue": 7120,
+            "DamageGrowth": 650,
+            "DazeValue": 5600,
+            "DazeGrowth": 260
+        },
+        "1651015": {
+            "DamageValue": 0,
+            "DamageGrowth": 0,
+            "DazeValue": 24760,
+            "DazeGrowth": 1130
+        },
+        "1651016": {
+            "DamageValue": 0,
+            "DamageGrowth": 0,
+            "DazeValue": 29520,
+            "DazeGrowth": 1350
+        },
+        "1651017": {
+            "DamageValue": 0,
+            "DamageGrowth": 0,
+            "DazeValue": 11920,
+            "DazeGrowth": 550
+        },
+        "1651018": {
+            "DamageValue": 43320,
+            "DamageGrowth": 3940,
+            "DazeValue": 29430,
+            "DazeGrowth": 1340
+        },
+        "1651019": {
+            "DamageValue": 14290,
+            "DamageGrowth": 1300,
+            "DazeValue": 8580,
+            "DazeGrowth": 390
+        },
+        "1651020": {
+            "DamageValue": 13940,
+            "DamageGrowth": 1270,
+            "DazeValue": 10950,
+            "DazeGrowth": 500
+        }
+    }
+}

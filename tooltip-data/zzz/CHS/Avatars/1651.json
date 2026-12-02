@@ -1,0 +1,510 @@
+{
+    "Name": "卡芙卡",
+    "UpgradeLevel": 0,
+    "ElementTypes": [
+        "Elec"
+    ],
+    "Specialty": {
+        "Id": 3,
+        "Name": "异常"
+    },
+    "Talents": {
+        "1": {
+            "Title": "绮梦华服的狂想",
+            "Description": "全队角色造成的<color=#FFFFFF>[紊乱]</color>伤害提升25%；卡芙卡<color=#FFFFFF>[掣电]</color>造成的伤害无视目标15%的全属性伤害抗性；卡芙卡发动<color=#FFFFFF>[终结技]</color>时，回复10点能量。",
+            "Lore": "在某个阳光和煦的下午，你或许也曾与她擦肩而过——\n「戗驳领的大衣？好像没买过……」\n「初秋限定？那也来一件。」\n「这件，这件，还有这件，都试试吧。」\n「噢！衣帽间也该换个更大的了~」 "
+        },
+        "2": {
+            "Title": "雾霭深处的梦魇",
+            "Description": "<color=#FFFFFF>[狩猎序曲]</color>期间，卡芙卡的异常精通提升35点，自身造成的伤害提升25%，退出<color=#FFFFFF>[狩猎序曲]</color>后，该效果继续生效20秒。",
+            "Lore": "雾霭层层，迷雾重重；\n于无数个黑夜中，她撑伞独行，伞尖滴落鲜艳的色彩，一如噩梦本身。\n「我擅长制造『恐惧』，即便…我对『恐惧』一无所知。」"
+        },
+        "3": {
+            "Title": "悲剧尽头的颤音",
+            "Description": "<color=#FFFFFF>[普通攻击]</color>、<color=#FFFFFF>[闪避]</color>、<color=#FFFFFF>[支援技]</color>、<color=#FFFFFF>[特殊技]</color>、<color=#FFFFFF>[连携技]</color> 技能等级+2",
+            "Lore": "悲伤，孤独，支配。\n优雅，疯狂，冷酷。\n而她恍若未闻，指尖在琴弦上滑动，奏响一曲狂想的乐章。\n「这蛛网如此脆弱，一触即破…」\n「它能切碎的，只有更脆弱的东西。」\n「比如…」\n——蛛丝碎裂之时，乐章戛然而止。"
+        },
+        "4": {
+            "Title": "月影之下的狩猎",
+            "Description": "全队角色<color=#FFFFFF>[连携技]</color>重击命中同时处于属性异常和失衡状态下的敌人时，卡芙卡会对敌人触发<color=#FFFFFF>[掣电]</color>，对目标造成原本<color=#FFFFFF>[紊乱]</color>效果60%的伤害，敌人在同一失衡期间仅能触发一次该效果。",
+            "Lore": "惊动所有岑寂的，是长靴敲击地面的声响…\n然后，便是永恒的颤栗…与噩梦的降临。\n「当猎物的痕迹突然消失，猎手就该小心了——」\n「因为，那往往是追猎关系逆转的征兆。」"
+        },
+        "5": {
+            "Title": "献予终末的旅途",
+            "Description": "<color=#FFFFFF>[普通攻击]</color>、<color=#FFFFFF>[闪避]</color>、<color=#FFFFFF>[支援技]</color>、<color=#FFFFFF>[特殊技]</color>、<color=#FFFFFF>[连携技]</color> 技能等级+2",
+            "Lore": "他们自宇宙各处而来，怀抱着不同的过去与回忆；\n他们的脚步交汇于此，从此踏上银河最盛大的舞台，献上寰宇最壮烈的华章。\n「我们所行的这条路绝不平坦…它伴随着烈火，伤痕和恶意。」\n「我们会一同起舞，逆流而上——直到宇宙的『终末』」。"
+        },
+        "6": {
+            "Title": "命运交叉的城堡",
+            "Description": "同一次<color=#FFFFFF>[狩猎序曲]</color>期间，卡芙卡最多可以连续发动6次<color=#FFFFFF>[强化特殊技]</color>；<color=#FFFFFF>[强化特殊技：暮夜猎曲·宣叙]</color>及其触发<color=#FFFFFF>[掣电]</color>的伤害无视目标30%的防御力；卡芙卡发动<color=#FFFFFF>[终结技]</color>后，接下来发动的6次<color=#FFFFFF>[强化特殊技]</color>的能量消耗降低至原本的50%，其中，<color=#FFFFFF>[强化特殊技：暮夜猎曲·宣叙]</color>的异常积蓄效率额外提升45%，重复触发时刷新可生效次数。",
+            "Lore": "长路漫漫，而她行走其中，注视群星明灭不定，翻转朝夕之间；\n而名为「命运」的东西，既看不见，也摸不着；却又如此确凿无疑、不容变更；\n「艾利欧让我相信：在这世界上并不存在真正的自由意志，选择不过是可能性的穷举。」\n「命运固然有千层面相，却为何…只向我们展示一副面孔？」"
+        }
+    },
+    "CoreSkill": {
+        "UniqueSkill": {
+            "Title": "核心被动：终焉奏鸣",
+            "DescriptionByLevel": {
+                "1": "卡芙卡的异常精通提升<color=#2BAD00>45</color>点，发动[强化特殊技：暮夜猎曲·宣叙]或[强化特殊技：暮夜猎曲·咏叹]时，回复15点<color=#FFFFFF>[即兴宣奏]</color>，<color=#FFFFFF>[即兴宣奏]</color>上限为120点；\n处于属性异常状态下的敌人发动攻击时，将触发1次<color=#FFFFFF>[掣电]</color>，造成原本<color=#FFFFFF>[紊乱]</color>效果3%的伤害，并额外附加卡芙卡<color=#2BAD00>232%</color>异常精通的伤害，每名敌人10秒内最多触发1次；\n卡芙卡<color=#FFFFFF>[掣电]</color>造成的伤害均视为<color=#FFFFFF>[紊乱]</color>伤害，<color=#FFFFFF>[掣电]</color>触发时，会记录本次伤害，并向周围敌人弹射最多3次，每次弹射时，造成较前一次伤害衰减50%的<color=#FFFFFF>[紊乱]</color>伤害；\n全队角色造成[紊乱]伤害时，若目标未处于失衡状态，此次[紊乱]伤害额外计算<color=#2BAD00>18%</color>的特殊失衡易伤倍率加成；\n若目标已处于失衡状态且此时失衡易伤倍率不高于<color=#2BAD00>{CAL:0.18+1,100,2}%</color>，此次[紊乱]伤害的失衡易伤倍率视为<color=#2BAD00>{CAL:0.18+1,100,2}%</color>。",
+                "2": "卡芙卡的异常精通提升<color=#2BAD00>53</color>点，发动[强化特殊技：暮夜猎曲·宣叙]或[强化特殊技：暮夜猎曲·咏叹]时，回复15点<color=#FFFFFF>[即兴宣奏]</color>，<color=#FFFFFF>[即兴宣奏]</color>上限为120点；\n处于属性异常状态下的敌人发动攻击时，将触发1次<color=#FFFFFF>[掣电]</color>，造成原本<color=#FFFFFF>[紊乱]</color>效果3%的伤害，并额外附加卡芙卡<color=#2BAD00>270%</color>异常精通的伤害，每名敌人10秒内最多触发1次；\n卡芙卡<color=#FFFFFF>[掣电]</color>造成的伤害均视为<color=#FFFFFF>[紊乱]</color>伤害，<color=#FFFFFF>[掣电]</color>触发时，会记录本次伤害，并向周围敌人弹射最多3次，每次弹射时，造成较前一次伤害衰减50%的<color=#FFFFFF>[紊乱]</color>伤害；\n全队角色造成[紊乱]伤害时，若目标未处于失衡状态，此次[紊乱]伤害额外计算<color=#2BAD00>20%</color>的特殊失衡易伤倍率加成；\n若目标已处于失衡状态且此时失衡易伤倍率不高于<color=#2BAD00>{CAL:0.2+1,100,2}%</color>，此次[紊乱]伤害的失衡易伤倍率视为<color=#2BAD00>{CAL:0.2+1,100,2}%</color>。",
+                "3": "卡芙卡的异常精通提升<color=#2BAD00>60</color>点，发动[强化特殊技：暮夜猎曲·宣叙]或[强化特殊技：暮夜猎曲·咏叹]时，回复15点<color=#FFFFFF>[即兴宣奏]</color>，<color=#FFFFFF>[即兴宣奏]</color>上限为120点；\n处于属性异常状态下的敌人发动攻击时，将触发1次<color=#FFFFFF>[掣电]</color>，造成原本<color=#FFFFFF>[紊乱]</color>效果3%的伤害，并额外附加卡芙卡<color=#2BAD00>308%</color>异常精通的伤害，每名敌人10秒内最多触发1次；\n卡芙卡<color=#FFFFFF>[掣电]</color>造成的伤害均视为<color=#FFFFFF>[紊乱]</color>伤害，<color=#FFFFFF>[掣电]</color>触发时，会记录本次伤害，并向周围敌人弹射最多3次，每次弹射时，造成较前一次伤害衰减50%的<color=#FFFFFF>[紊乱]</color>伤害；\n全队角色造成[紊乱]伤害时，若目标未处于失衡状态，此次[紊乱]伤害额外计算<color=#2BAD00>23%</color>的特殊失衡易伤倍率加成；\n若目标已处于失衡状态且此时失衡易伤倍率不高于<color=#2BAD00>{CAL:0.23+1,100,2}%</color>，此次[紊乱]伤害的失衡易伤倍率视为<color=#2BAD00>{CAL:0.23+1,100,2}%</color>。",
+                "4": "卡芙卡的异常精通提升<color=#2BAD00>68</color>点，发动[强化特殊技：暮夜猎曲·宣叙]或[强化特殊技：暮夜猎曲·咏叹]时，回复15点<color=#FFFFFF>[即兴宣奏]</color>，<color=#FFFFFF>[即兴宣奏]</color>上限为120点；\n处于属性异常状态下的敌人发动攻击时，将触发1次<color=#FFFFFF>[掣电]</color>，造成原本<color=#FFFFFF>[紊乱]</color>效果3%的伤害，并额外附加卡芙卡<color=#2BAD00>346%</color>异常精通的伤害，每名敌人10秒内最多触发1次；\n卡芙卡<color=#FFFFFF>[掣电]</color>造成的伤害均视为<color=#FFFFFF>[紊乱]</color>伤害，<color=#FFFFFF>[掣电]</color>触发时，会记录本次伤害，并向周围敌人弹射最多3次，每次弹射时，造成较前一次伤害衰减50%的<color=#FFFFFF>[紊乱]</color>伤害；\n全队角色造成[紊乱]伤害时，若目标未处于失衡状态，此次[紊乱]伤害额外计算<color=#2BAD00>26%</color>的特殊失衡易伤倍率加成；\n若目标已处于失衡状态且此时失衡易伤倍率不高于<color=#2BAD00>{CAL:0.26+1,100,2}%</color>，此次[紊乱]伤害的失衡易伤倍率视为<color=#2BAD00>{CAL:0.26+1,100,2}%</color>。",
+                "5": "卡芙卡的异常精通提升<color=#2BAD00>75</color>点，发动[强化特殊技：暮夜猎曲·宣叙]或[强化特殊技：暮夜猎曲·咏叹]时，回复15点<color=#FFFFFF>[即兴宣奏]</color>，<color=#FFFFFF>[即兴宣奏]</color>上限为120点；\n处于属性异常状态下的敌人发动攻击时，将触发1次<color=#FFFFFF>[掣电]</color>，造成原本<color=#FFFFFF>[紊乱]</color>效果3%的伤害，并额外附加卡芙卡<color=#2BAD00>384%</color>异常精通的伤害，每名敌人10秒内最多触发1次；\n卡芙卡<color=#FFFFFF>[掣电]</color>造成的伤害均视为<color=#FFFFFF>[紊乱]</color>伤害，<color=#FFFFFF>[掣电]</color>触发时，会记录本次伤害，并向周围敌人弹射最多3次，每次弹射时，造成较前一次伤害衰减50%的<color=#FFFFFF>[紊乱]</color>伤害；\n全队角色造成[紊乱]伤害时，若目标未处于失衡状态，此次[紊乱]伤害额外计算<color=#2BAD00>29%</color>的特殊失衡易伤倍率加成；\n若目标已处于失衡状态且此时失衡易伤倍率不高于<color=#2BAD00>{CAL:0.29+1,100,2}%</color>，此次[紊乱]伤害的失衡易伤倍率视为<color=#2BAD00>{CAL:0.29+1,100,2}%</color>。",
+                "6": "卡芙卡的异常精通提升<color=#2BAD00>83</color>点，发动[强化特殊技：暮夜猎曲·宣叙]或[强化特殊技：暮夜猎曲·咏叹]时，回复15点<color=#FFFFFF>[即兴宣奏]</color>，<color=#FFFFFF>[即兴宣奏]</color>上限为120点；\n处于属性异常状态下的敌人发动攻击时，将触发1次<color=#FFFFFF>[掣电]</color>，造成原本<color=#FFFFFF>[紊乱]</color>效果3%的伤害，并额外附加卡芙卡<color=#2BAD00>422%</color>异常精通的伤害，每名敌人10秒内最多触发1次；\n卡芙卡<color=#FFFFFF>[掣电]</color>造成的伤害均视为<color=#FFFFFF>[紊乱]</color>伤害，<color=#FFFFFF>[掣电]</color>触发时，会记录本次伤害，并向周围敌人弹射最多3次，每次弹射时，造成较前一次伤害衰减50%的<color=#FFFFFF>[紊乱]</color>伤害；\n全队角色造成[紊乱]伤害时，若目标未处于失衡状态，此次[紊乱]伤害额外计算<color=#2BAD00>32%</color>的特殊失衡易伤倍率加成；\n若目标已处于失衡状态且此时失衡易伤倍率不高于<color=#2BAD00>{CAL:0.32+1,100,2}%</color>，此次[紊乱]伤害的失衡易伤倍率视为<color=#2BAD00>{CAL:0.32+1,100,2}%</color>。",
+                "7": "卡芙卡的异常精通提升<color=#2BAD00>90</color>点，发动[强化特殊技：暮夜猎曲·宣叙]或[强化特殊技：暮夜猎曲·咏叹]时，回复15点<color=#FFFFFF>[即兴宣奏]</color>，<color=#FFFFFF>[即兴宣奏]</color>上限为120点；\n处于属性异常状态下的敌人发动攻击时，将触发1次<color=#FFFFFF>[掣电]</color>，造成原本<color=#FFFFFF>[紊乱]</color>效果3%的伤害，并额外附加卡芙卡<color=#2BAD00>460%</color>异常精通的伤害，每名敌人10秒内最多触发1次；\n卡芙卡<color=#FFFFFF>[掣电]</color>造成的伤害均视为<color=#FFFFFF>[紊乱]</color>伤害，<color=#FFFFFF>[掣电]</color>触发时，会记录本次伤害，并向周围敌人弹射最多3次，每次弹射时，造成较前一次伤害衰减50%的<color=#FFFFFF>[紊乱]</color>伤害；\n全队角色造成[紊乱]伤害时，若目标未处于失衡状态，此次[紊乱]伤害额外计算<color=#2BAD00>35%</color>的特殊失衡易伤倍率加成；\n若目标已处于失衡状态且此时失衡易伤倍率不高于<color=#2BAD00>{CAL:0.35+1,100,2}%</color>，此次[紊乱]伤害的失衡易伤倍率视为<color=#2BAD00>{CAL:0.35+1,100,2}%</color>。"
+            }
+        },
+        "MathSkill": {
+            "Title": "额外能力：宽恕无关慈悲",
+            "Description": "队伍中存在<color=#FFFFFF>[支援]</color>角色或其他<color=#FFFFFF>[异常]</color>角色时触发：\n卡芙卡对敌人施加<color=#2EB6FF>[感电]</color>效果时，该效果的持续时间提升3秒；[普通攻击：失序回响]可延长<color=#2EB6FF>电属性异常状态</color>持续时间上限增加至13秒；\n进入接战状态时或队伍中其他角色对敌人施加属性异常效果时，若卡芙卡初始能量自动回复大于1.2点，超过部分每超过0.12点，自身异常掌控提升10点，最多提升140点，持续30秒，重复触发时刷新持续时间。"
+        },
+        "AwakenAbility": {},
+        "BaseProps": [
+            {
+                "31201": 0,
+                "12101": 0
+            },
+            {
+                "31201": 18,
+                "12101": 0
+            },
+            {
+                "31201": 18,
+                "12101": 25
+            },
+            {
+                "31201": 36,
+                "12101": 25
+            },
+            {
+                "31201": 36,
+                "12101": 50
+            },
+            {
+                "31201": 54,
+                "12101": 50
+            },
+            {
+                "31201": 54,
+                "12101": 75
+            }
+        ]
+    },
+    "Terms": {
+        "1000050": {
+            "Title": "[掣电]",
+            "Description": "<color=#FFFFFF>[普通攻击]</color>第四段或<color=#FFFFFF>[强化特殊技：暮夜猎曲·宣叙]</color>的最后一击命中处于属性异常状态下的敌人，或处于属性异常状态下的敌人发动攻击时，触发<color=#FFFFFF>[掣电]</color>。\n<color=#FFFFFF>[掣电]</color>造成附加卡芙卡异常精通倍率的<color=#FFFFFF>[紊乱]</color>伤害，可向周围敌人弹射最多3次，伤害逐次衰减。",
+            "Source": "核心被动：终焉奏鸣"
+        },
+        "1000044": {
+            "Title": "[即兴宣奏]",
+            "Description": "卡芙卡发动<color=#FFFFFF>[强化特殊技]</color>时获得<color=#FFFFFF>[即兴宣奏]</color>；\n<color=#FFFFFF>[即兴宣奏]</color>最多储存120点，达到90点时可长按 <IconMap:Icon_Normal> 消耗90点资源发动<color=#FFFFFF>[普通攻击：失序回响]</color>。",
+            "Source": "核心被动：终焉奏鸣"
+        },
+        "1000045": {
+            "Title": "[狩猎序曲]",
+            "Description": "发动<color=#FFFFFF>[特殊技：暮夜猎曲]</color>后，卡芙卡进入<color=#FFFFFF>[狩猎序曲]</color>。\n点按 <IconMap:Icon_Normal> 发动<color=#FFFFFF>[强化特殊技：暮夜猎曲·宣叙]</color>；\n点按 <IconMap:Icon_SpecialReady> 发动<color=#FFFFFF>[强化特殊技：暮夜猎曲·咏叹]</color>；\n点按 <IconMap:Icon_Evade> 退出姿态。",
+            "Source": "特殊技：暮夜猎曲·狂想"
+        }
+    },
+    "SkillDescriptions": {
+        "0": {
+            "165100001": {
+                "Title": "普通攻击：折磨",
+                "Description": "点按 <IconMap:Icon_Normal> 发动：\n向前方进行至多四段攻击，造成<color=#2EB6FF>电属性伤害</color>；\n第四段攻击的最后一击命中处于属性异常状态下的敌人时，触发1次<Term:1000050></Term>，造成原本<color=#FFFFFF>[紊乱]</color>效果1%的伤害，并额外附加卡芙卡<color=#2BAD00>{CAL:110+AvatarSkillLevel(0)*10,1,2}%</color>异常精通的伤害；\n第三、四段攻击期间抗打断等级提升。"
+            },
+            "165100002": {
+                "Title": "普通攻击：失序回响",
+                "Description": "<Term:1000044></Term>不少于90点时，消耗90点<color=#FFFFFF>[即兴宣奏]</color>，长按 <IconMap:Icon_Normal> 发动：\n对前方范围的敌人造成大量<color=#2EB6FF>电属性伤害</color>；\n招式的最后一击命中处于<color=#2EB6FF>电属性异常状态</color>下的敌人时不会触发属性异常，延长<color=#2EB6FF>电属性异常状态</color>3秒，最多延长至10秒；\n招式的最后一击命中处于属性异常状态下的敌人时，触发特殊的<color=#FFFFFF>[紊乱]</color>效果<color=#FFFFFF>[极性紊乱]</color>，对目标造成原本<color=#FFFFFF>[紊乱]</color>效果25%的伤害，并额外附加卡芙卡<color=#2BAD00>{CAL:14.2+AvatarSkillLevel(0)*1.15,100,2}%</color>异常精通的伤害，<color=#FFFFFF>[极性紊乱]</color>不会清除目标所处的属性异常状态；\n招式发动期间拥有无敌效果。"
+            },
+            "165100015": {
+                "Title": "普通攻击：折磨"
+            },
+            "165100016": {
+                "Description": "一段伤害倍率",
+                "Param": "{Skill:1651001, Prop:1001}"
+            },
+            "165100017": {
+                "Description": "二段伤害倍率",
+                "Param": "{Skill:1651002, Prop:1001}"
+            },
+            "165100018": {
+                "Description": "三段伤害倍率",
+                "Param": "{Skill:1651003, Prop:1001}"
+            },
+            "165100019": {
+                "Description": "四段伤害倍率",
+                "Param": "{Skill:1651004, Prop:1001}"
+            },
+            "165100020": {
+                "Description": "一段失衡倍率",
+                "Param": "{Skill:1651001, Prop:1002}"
+            },
+            "165100021": {
+                "Description": "二段失衡倍率",
+                "Param": "{Skill:1651002, Prop:1002}"
+            },
+            "165100022": {
+                "Description": "三段失衡倍率",
+                "Param": "{Skill:1651003, Prop:1002}"
+            },
+            "165100023": {
+                "Description": "四段失衡倍率",
+                "Param": "{Skill:1651004, Prop:1002}"
+            },
+            "165100024": {
+                "Description": "额外附加伤害倍率",
+                "Param": "{CAL:110+AvatarSkillLevel(0)*10,1,2}%"
+            },
+            "165100025": {
+                "Title": "普通攻击：失序回响"
+            },
+            "165100026": {
+                "Description": "伤害倍率",
+                "Param": "{Skill:1651005, Prop:1001}"
+            },
+            "165100027": {
+                "Description": "失衡倍率",
+                "Param": "{Skill:1651005, Prop:1002}"
+            },
+            "165100028": {
+                "Description": "额外附加伤害倍率",
+                "Param": "{CAL:14.2+AvatarSkillLevel(0)*1.15,100,2}%"
+            }
+        },
+        "1": {
+            "165100003": {
+                "Title": "特殊技：暮夜猎曲",
+                "Description": "点按 <IconMap:Icon_Special> 发动：\n向前方发动斩击，造成<color=#2EB6FF>电属性伤害</color>；\n招式发动期间抗打断等级提升。"
+            },
+            "165100004": {
+                "Title": "特殊技：暮夜猎曲·狂想",
+                "Description": "能量足够时，点按 <IconMap:Icon_SpecialReady> 发动：\n向前方发动斩击，造成<color=#2EB6FF>电属性伤害</color>；\n进入[狩猎序曲]，在[狩猎序曲]下可以连续发动<color=#FFFFFF>[强化特殊技：暮夜猎曲·宣叙]</color>或<color=#FFFFFF>[强化特殊技：暮夜猎曲·咏叹]</color>；\n在[狩猎序曲]下点按 <IconMap:Icon_Evade> 或停留一段时间，会退出[狩猎序曲]；若通过这种方式退出[狩猎序曲]，且本轮未发动任何[强化特殊技]，则消耗20点能量；\n招式发动期间拥有无敌效果。"
+            },
+            "165100005": {
+                "Title": "强化特殊技：暮夜猎曲·宣叙",
+                "Description": "<Term:1000045></Term>下，点按 <IconMap:Icon_Normal> 发动：\n消耗能量并向前方发动斩击，造成<color=#2EB6FF>电属性伤害</color>；\n每轮[狩猎序曲]最多连续发动3轮[强化特殊技]，保持长按时，提前发动末轮[强化特殊技：暮夜猎曲·宣叙]；\n招式的最后一击命中处于属性异常状态下的敌人时，触发1次<Term:1000050></Term>，造成原本<color=#FFFFFF>[紊乱]</color>效果15%的伤害，并额外附加卡芙卡<color=#2BAD00>{CAL:1040+AvatarSkillLevel(1)*80,1,2}%</color>异常精通的伤害；\n招式的最后一击命中处于<color=#2EB6FF>电属性异常状态</color>下的敌人时，不会触发属性异常；\n招式发动期间拥有无敌效果。"
+            },
+            "165100006": {
+                "Title": "强化特殊技：暮夜猎曲·咏叹",
+                "Description": "<Term:1000045></Term>下，点按 <IconMap:Icon_SpecialReady> 发动：\n消耗能量并向前方发动射击，造成<color=#2EB6FF>电属性伤害</color>；\n每轮[狩猎序曲]最多连续发动3轮[强化特殊技]，保持长按时，提前发动末轮[强化特殊技：暮夜猎曲·咏叹]；\n招式命中未处于<color=#2EB6FF>电属性异常状态</color>下的敌人时，异常积蓄效率提升50%；\n招式发动期间拥有无敌效果。"
+            },
+            "165100029": {
+                "Title": "特殊技：暮夜猎曲"
+            },
+            "165100030": {
+                "Description": "伤害倍率",
+                "Param": "{Skill:1651006, Prop:1001}"
+            },
+            "165100031": {
+                "Description": "失衡倍率",
+                "Param": "{Skill:1651006, Prop:1002}"
+            },
+            "165100032": {
+                "Title": "特殊技：暮夜猎曲·狂想"
+            },
+            "165100033": {
+                "Description": "伤害倍率",
+                "Param": "{Skill:1651007, Prop:1001}"
+            },
+            "165100034": {
+                "Description": "失衡倍率",
+                "Param": "{Skill:1651007, Prop:1002}"
+            },
+            "165100035": {
+                "Title": "强化特殊技：暮夜猎曲·宣叙"
+            },
+            "165100036": {
+                "Description": "伤害倍率",
+                "Param": "{Skill:1651008, Prop:1001}"
+            },
+            "165100037": {
+                "Description": "失衡倍率",
+                "Param": "{Skill:1651008, Prop:1002}"
+            },
+            "165100038": {
+                "Description": "末轮伤害倍率",
+                "Param": "{{Skill:1651008, Prop:1001} + {Skill:1651019, Prop:1001}}"
+            },
+            "165100039": {
+                "Description": "末轮失衡倍率",
+                "Param": "{{Skill:1651008, Prop:1002} + {Skill:1651019, Prop:1002}}"
+            },
+            "165100040": {
+                "Description": "[暮夜猎曲·宣叙]能量消耗",
+                "Param": "20点"
+            },
+            "165100041": {
+                "Description": "额外附加伤害倍率",
+                "Param": "{CAL:1040+AvatarSkillLevel(1)*80,1,2}%"
+            },
+            "165100042": {
+                "Title": "强化特殊技：暮夜猎曲·咏叹"
+            },
+            "165100043": {
+                "Description": "伤害倍率",
+                "Param": "{Skill:1651009, Prop:1001}"
+            },
+            "165100044": {
+                "Description": "失衡倍率",
+                "Param": "{Skill:1651009, Prop:1002}"
+            },
+            "165100045": {
+                "Description": "末轮伤害倍率",
+                "Param": "{{Skill:1651009, Prop:1001} + {Skill:1651020, Prop:1001}}"
+            },
+            "165100046": {
+                "Description": "末轮失衡倍率",
+                "Param": "{{Skill:1651009, Prop:1002} + {Skill:1651020, Prop:1002}}"
+            },
+            "165100047": {
+                "Description": "[暮夜猎曲·咏叹]能量消耗",
+                "Param": "20点"
+            }
+        },
+        "2": {
+            "165100007": {
+                "Title": "闪避：逐影",
+                "Description": "点按 <IconMap:Icon_Evade> 发动：\n快速的冲刺闪避；\n招式发动期间拥有无敌效果。"
+            },
+            "165100008": {
+                "Title": "冲刺攻击：掠夺",
+                "Description": "闪避时，点按 <IconMap:Icon_Normal> 发动：\n向前方进行攻击，造成<color=#2EB6FF>电属性伤害</color>。"
+            },
+            "165100009": {
+                "Title": "闪避反击：倏逝",
+                "Description": "触发<color=#FFFFFF>[极限闪避]</color>时，点按 <IconMap:Icon_Normal> 发动：\n向前方发动快速斩击，造成<color=#2EB6FF>电属性伤害</color>；\n招式发动期间拥有无敌效果。"
+            },
+            "165100048": {
+                "Title": "冲刺攻击：掠夺"
+            },
+            "165100049": {
+                "Description": "伤害倍率",
+                "Param": "{Skill:1651010, Prop:1001}"
+            },
+            "165100050": {
+                "Description": "失衡倍率",
+                "Param": "{Skill:1651010, Prop:1002}"
+            },
+            "165100051": {
+                "Title": "闪避反击：倏逝"
+            },
+            "165100052": {
+                "Description": "伤害倍率",
+                "Param": "{Skill:1651011, Prop:1001}"
+            },
+            "165100053": {
+                "Description": "失衡倍率",
+                "Param": "{Skill:1651011, Prop:1002}"
+            }
+        },
+        "3": {
+            "165100010": {
+                "Title": "连携技：月色协奏",
+                "Description": "触发<color=#FFFFFF>[连携技]</color>时，选择对应角色发动：\n向前方发动多段攻击，造成大量<color=#2EB6FF>电属性伤害</color>；\n招式发动期间拥有无敌效果。"
+            },
+            "165100011": {
+                "Title": "终结技：致昨日的挽歌",
+                "Description": "喧响等级达到<color=#FFFFFF>[极]</color>时，点按 <IconMap:Icon_UltimateReady> 发动：\n在前方制造大范围爆炸，造成大量<color=#2EB6FF>电属性伤害</color>；\n招式的最后一击命中处于属性异常状态下的敌人时，触发特殊的<color=#FFFFFF>[紊乱]</color>效果<color=#FFFFFF>[极性紊乱]</color>，对目标造成原本<color=#FFFFFF>[紊乱]</color>效果25%的伤害，并额外附加卡芙卡<color=#2BAD00>{CAL:14.2+AvatarSkillLevel(3)*1.15,100,2}%</color>异常精通的伤害，<color=#FFFFFF>[极性紊乱]</color>不会清除目标所处的属性异常状态；\n招式发动期间拥有无敌效果。"
+            },
+            "165100054": {
+                "Title": "连携技：月色协奏"
+            },
+            "165100055": {
+                "Description": "伤害倍率",
+                "Param": "{Skill:1651012, Prop:1001}"
+            },
+            "165100056": {
+                "Description": "失衡倍率",
+                "Param": "{Skill:1651012, Prop:1002}"
+            },
+            "165100057": {
+                "Title": "终结技：致昨日的挽歌"
+            },
+            "165100058": {
+                "Description": "伤害倍率",
+                "Param": "{Skill:1651013, Prop:1001}"
+            },
+            "165100059": {
+                "Description": "失衡倍率",
+                "Param": "{Skill:1651013, Prop:1002}"
+            },
+            "165100060": {
+                "Description": "额外附加伤害倍率",
+                "Param": "{CAL:14.2+AvatarSkillLevel(3)*1.15,100,2}%"
+            }
+        },
+        "6": {
+            "165100012": {
+                "Title": "快速支援：摩挲",
+                "Description": "当前操作中的角色被击飞时，点按 <IconMap:Icon_Switch> 发动：\n向前方发动快速斩击，造成<color=#2EB6FF>电属性伤害</color>；\n招式发动期间拥有无敌效果。"
+            },
+            "165100013": {
+                "Title": "招架支援：支配",
+                "Description": "前场角色即将被攻击时，点按 <IconMap:Icon_Switch> 发动：\n招架敌人的攻击，累积大量失衡值；\n招式发动期间拥有无敌效果。"
+            },
+            "165100014": {
+                "Title": "支援突击：独白",
+                "Description": "发动<color=#FFFFFF>[招架支援]</color>后，点按 <IconMap:Icon_Normal> 发动：\n围绕敌人射击后，进行终结斩击，造成<color=#2EB6FF>电属性伤害</color>；\n招式发动期间拥有无敌效果。"
+            },
+            "165100061": {
+                "Title": "快速支援：摩挲"
+            },
+            "165100062": {
+                "Description": "伤害倍率",
+                "Param": "{Skill:1651014, Prop:1001}"
+            },
+            "165100063": {
+                "Description": "失衡倍率",
+                "Param": "{Skill:1651014, Prop:1002}"
+            },
+            "165100064": {
+                "Title": "招架支援：支配"
+            },
+            "165100065": {
+                "Description": "轻招架失衡倍率",
+                "Param": "{Skill:1651015, Prop:1002}"
+            },
+            "165100066": {
+                "Description": "重招架失衡倍率",
+                "Param": "{Skill:1651016, Prop:1002}"
+            },
+            "165100067": {
+                "Description": "连续招架失衡倍率",
+                "Param": "{Skill:1651017, Prop:1002}"
+            },
+            "165100068": {
+                "Title": "支援突击：独白"
+            },
+            "165100069": {
+                "Description": "伤害倍率",
+                "Param": "{Skill:1651018, Prop:1001}"
+            },
+            "165100070": {
+                "Description": "失衡倍率",
+                "Param": "{Skill:1651018, Prop:1002}"
+            }
+        }
+    },
+    "Skills": {
+        "1651001": {
+            "DamageValue": 7010,
+            "DamageGrowth": 640,
+            "DazeValue": 3860,
+            "DazeGrowth": 180
+        },
+        "1651002": {
+            "DamageValue": 8680,
+            "DamageGrowth": 790,
+            "DazeValue": 5390,
+            "DazeGrowth": 250
+        },
+        "1651003": {
+            "DamageValue": 15690,
+            "DamageGrowth": 1430,
+            "DazeValue": 9250,
+            "DazeGrowth": 430
+        },
+        "1651004": {
+            "DamageValue": 40830,
+            "DamageGrowth": 3720,
+            "DazeValue": 25150,
+            "DazeGrowth": 1150
+        },
+        "1651005": {
+            "DamageValue": 107340,
+            "DamageGrowth": 9760,
+            "DazeValue": 29340,
+            "DazeGrowth": 1340
+        },
+        "1651006": {
+            "DamageValue": 3270,
+            "DamageGrowth": 300,
+            "DazeValue": 2570,
+            "DazeGrowth": 120
+        },
+        "1651007": {
+            "DamageValue": 10270,
+            "DamageGrowth": 940,
+            "DazeValue": 5650,
+            "DazeGrowth": 260
+        },
+        "1651008": {
+            "DamageValue": 41900,
+            "DamageGrowth": 3810,
+            "DazeValue": 17990,
+            "DazeGrowth": 820
+        },
+        "1651009": {
+            "DamageValue": 23810,
+            "DamageGrowth": 2170,
+            "DazeValue": 18710,
+            "DazeGrowth": 860
+        },
+        "1651010": {
+            "DamageValue": 10040,
+            "DamageGrowth": 920,
+            "DazeValue": 3950,
+            "DazeGrowth": 180
+        },
+        "1651011": {
+            "DamageValue": 32510,
+            "DamageGrowth": 2960,
+            "DazeValue": 22190,
+            "DazeGrowth": 1010
+        },
+        "1651012": {
+            "DamageValue": 106950,
+            "DamageGrowth": 9730,
+            "DazeValue": 32830,
+            "DazeGrowth": 1500
+        },
+        "1651013": {
+            "DamageValue": 199510,
+            "DamageGrowth": 18140,
+            "DazeValue": 15410,
+            "DazeGrowth": 710
+        },
+        "1651014": {
+            "DamageValue": 7120,
+            "DamageGrowth": 650,
+            "DazeValue": 5600,
+            "DazeGrowth": 260
+        },
+        "1651015": {
+            "DamageValue": 0,
+            "DamageGrowth": 0,
+            "DazeValue": 24760,
+            "DazeGrowth": 1130
+        },
+        "1651016": {
+            "DamageValue": 0,
+            "DamageGrowth": 0,
+            "DazeValue": 29520,
+            "DazeGrowth": 1350
+        },
+        "1651017": {
+            "DamageValue": 0,
+            "DamageGrowth": 0,
+            "DazeValue": 11920,
+            "DazeGrowth": 550
+        },
+        "1651018": {
+            "DamageValue": 43320,
+            "DamageGrowth": 3940,
+            "DazeValue": 29430,
+            "DazeGrowth": 1340
+        },
+        "1651019": {
+            "DamageValue": 14290,
+            "DamageGrowth": 1300,
+            "DazeValue": 8580,
+            "DazeGrowth": 390
+        },
+        "1651020": {
+            "DamageValue": 13940,
+            "DamageGrowth": 1270,
+            "DazeValue": 10950,
+            "DazeGrowth": 500
+        }
+    }
+}

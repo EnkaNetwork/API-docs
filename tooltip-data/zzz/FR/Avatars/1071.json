@@ -11,7 +11,7 @@
     "Talents": {
         "1": {
             "Title": "Formation en fer de lance",
-            "Description": "Lorsque César devient le personnage contrôlé en combat, elle confère immédiatement à toute l'escouade un bouclier <color=#FFFFFF>Égide rayonnante</color>. Cet effet peut être déclenché une fois toutes les 300 s. Lorsque <color=#FFFFFF>Égide rayonnante</color> est active, les ennemis situés dans un rayon de 5 m autour du personnage protégé par le bouclier subissent une réduction de 15 % de toutes leurs RÉS d'attribut.",
+            "Description": "Lorsque César devient le personnage contrôlé en combat, elle confère immédiatement à toute l'escouade un bouclier <color=#FFFFFF>Égide rayonnante</color>. Cet effet peut être déclenché une fois toutes les 300 s. Lorsque <color=#FFFFFF>Égide rayonnante</color> est active, les ennemis situés dans un rayon de 5 m autour du personnage protégé par le bouclier subissent une réduction de 15 % de la RÉS aux DGT de tous les attributs.",
             "Lore": "« Big Daddy m'a dit que c'était quand on formait une flèche avec les motos pour foncer avec une force incroyable directement sur le point faible de l'ennemi !\nEt c'est moi qui mène l'assaut bien sûr ! »"
         },
         "2": {
@@ -361,6 +361,10 @@
                 "Title": "Soutien de suivi : Lame assistante",
                 "Description": "Après un <color=#FFFFFF>soutien défensif</color>, appuyez sur <IconMap:Icon_Normal> pour activer :\nLance le bouclier en avant, assénant ainsi une puissante attaque tournoyante aux ennemis qui est suivie d'une entaille, qui infligent des <color=#F0D12B>DGT physiques</color>.\nAprès avoir activé cette compétence, appuyez sur <IconMap:Icon_Special> ou <IconMap:Icon_SpecialReady> pour déclencher un <color=#FFFFFF>contre défensif</color> et activer <color=#FFFFFF>Attaque spéciale : Percée rugissante</color> ou <color=#FFFFFF>Attaque spéciale EX : Bouclier percutant surpuissant</color>.\nLe personnage est invulnérable pendant l'utilisation de cette compétence."
             },
+            "107100017": {
+                "Title": "Soutien de contre : Répression du bastion",
+                "Description": "Lorsque César ou le personnage sur le terrain est sur le point d'être touché par la compétence de contrôle de certains ennemis, appuyez sur <IconMap:Icon_Switch> pour activer :\nS'engage dans une épreuve de force avec l'ennemi. En remportant l'épreuve de force, vous neutralisez la compétence de contrôle de l'ennemi et infligez des <color=#F0D12B>DGT physiques</color>.\nLe personnage est invulnérable pendant l'utilisation de cette compétence.\nAprès l'utilisation de cette compétence, appuyez sur <IconMap:Icon_Normal> pour lancer immédiatement <color=#FFFFFF>Soutien de suivi : Lame assistante</color>."
+            },
             "107110054": {
                 "Title": "Soutien rapide : Changement de voie"
             },
@@ -397,6 +401,17 @@
             "107110063": {
                 "Description": "Multiplicateur de confusion",
                 "Param": "{Skill:1071024, Prop:1002}"
+            },
+            "107110064": {
+                "Title": "Soutien de contre : Répression du bastion"
+            },
+            "107110065": {
+                "Description": "Multiplicateur de DGT",
+                "Param": "{Skill:1071025, Prop:1001}"
+            },
+            "107110066": {
+                "Description": "Multiplicateur de confusion",
+                "Param": "{Skill:1071025, Prop:1002}"
             }
         }
     },
@@ -544,6 +559,12 @@
             "DamageGrowth": 3710,
             "DazeValue": 35630,
             "DazeGrowth": 1620
+        },
+        "1071025": {
+            "DamageValue": 92620,
+            "DamageGrowth": 8420,
+            "DazeValue": 72440,
+            "DazeGrowth": 3300
         }
     }
 }

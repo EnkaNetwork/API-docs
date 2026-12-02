@@ -1,0 +1,510 @@
+{
+    "Name": "Kafka",
+    "UpgradeLevel": 0,
+    "ElementTypes": [
+        "Elec"
+    ],
+    "Specialty": {
+        "Id": 3,
+        "Name": "Anômalo"
+    },
+    "Talents": {
+        "1": {
+            "Title": "Rapsódia de Vestes Oníricas",
+            "Description": "Todos os personagens da equipe causam 25% mais dano de <color=#FFFFFF>Disfunção</color>. O dano causado pelo <color=#FFFFFF>Relâmpago</color> de Kafka ignora 15% da resistência a dano de todos os atributos do alvo. Quando Kafka usa o <color=#FFFFFF>Supremo</color>, recupera 10 de Energia.",
+            "Lore": "Numa tarde de sol ameno, talvez você também tenha cruzado com ela...\n\"Um casaco com lapela pontuda? Acho que nunca comprei um...\"\n\"Edição limitada de início de outono? Então vou levar um também.\"\n\"Este, este e mais este, vou experimentar todos.\"\n\"Ah! Já está na hora de trocar o closet por um maior!\""
+        },
+        "2": {
+            "Title": "Pesadelo nas Profundezas da Névoa",
+            "Description": "Durante o estado de <color=#FFFFFF>Prelúdio da Caçada</color>, a Proficiência de Anomalia de Kafka aumenta 35 e o dano causado por ela aumenta 25%. Após sair de <color=#FFFFFF>Prelúdio da Caçada</color>, esse efeito continua ativo por 20s.",
+            "Lore": "Camadas de bruma, densas como a Névoa Misteriosa.\nEm incontáveis noites escuras, ela caminha sozinha sob o guarda-chuva, e da ponta dele pingam cores vivas, tal qual o próprio pesadelo.\n\"Sou boa em criar o 'medo', mesmo que... eu não saiba nada sobre o 'medo'.\""
+        },
+        "3": {
+            "Title": "Vibração do Crepúsculo",
+            "Description": "Obtém +2 níveis de <color=#FFFFFF>Ataque Básico</color>, <color=#FFFFFF>Esquiva</color>, <color=#FFFFFF>Ataque de Assistência</color>, <color=#FFFFFF>Ataque Especial</color> e <color=#FFFFFF>Ataque em Cadeia</color>",
+            "Lore": "Tristeza, solidão, dominação.\nElegância, loucura, frieza.\nMas ela parecia não ouvir nada. Seus dedos deslizavam pelas cordas, tocando uma melodia de fúria e devaneio.\n\"Esta teia é tão frágil que se rompe ao menor toque...\"\n\"Tudo o que ela consegue cortar são coisas ainda mais frágeis.\"\n\"Como...\"\n— No instante em que o fio de seda se partiu, a melodia cessou abruptamente."
+        },
+        "4": {
+            "Title": "Caçada Sob a Luz da Lua",
+            "Description": "Quando o golpe pesado do <color=#FFFFFF>Ataque em Cadeia</color> de qualquer personagem da equipe atinge um inimigo afetado por Anomalia de Atributo e em Desequilíbrio ao mesmo tempo, Kafka lança um <color=#FFFFFF>Relâmpago</color> no alvo, causando o equivalente a 60% do dano do efeito original de <color=#FFFFFF>Disfunção</color>. Esse efeito só pode ser ativado uma vez por inimigo durante o mesmo período de Desequilíbrio.",
+            "Lore": "O que perturba todo o silêncio é o som de botas pesadas batendo no chão...\nE então, vem o estremecer eterno... e a chegada do pesadelo.\n\"Quando o rastro da presa desaparece de repente, o caçador deve ter cuidado...\"\n\"Pois isso costuma ser o sinal de que os papéis de caçador e presa estão se invertendo.\""
+        },
+        "5": {
+            "Title": "Uma Jornada Dedicada ao Fim",
+            "Description": "Obtém +2 níveis de <color=#FFFFFF>Ataque Básico</color>, <color=#FFFFFF>Esquiva</color>, <color=#FFFFFF>Ataque de Assistência</color>, <color=#FFFFFF>Ataque Especial</color> e <color=#FFFFFF>Ataque em Cadeia</color>",
+            "Lore": "Eles vieram de todos os cantos do universo, trazendo consigo passados e memórias distintos.\nSeus passos se cruzaram aqui e, a partir de agora, eles subirão ao maior palco da galáxia para entoar o mais grandioso hino do cosmos.\n\"O caminho que trilhamos jamais será fácil... Ele vem acompanhado de Fogo Ardente, cicatrizes e malícia.\"\n\"Dançaremos juntos, contra a correnteza... até o 'fim' do universo.\""
+        },
+        "6": {
+            "Title": "Castelo de Destinos Cruzados",
+            "Description": "Durante cada ativação de <color=#FFFFFF>Prelúdio da Caçada</color>, Kafka pode usar até 6 <color=#FFFFFF>Ataque Especial Reforçado</color> consecutivos. O dano do <color=#FFFFFF>Ataque Especial Reforçado: Caçada Noturna — Recitativa</color> e do <color=#FFFFFF>Relâmpago</color> ativado por ele ignora 30% da DEF do alvo. Após usar o <color=#FFFFFF>Supremo</color>, o Consumo de Energia dos próximos 6 <color=#FFFFFF>Ataques Especiais Reforçados</color> é reduzido para 50% do valor original. Além disso, a Taxa de Amplificação de Anomalia do <color=#FFFFFF>Ataque Especial Reforçado: Caçada Noturna — Recitativa</color> aumenta em 45% adicionais. Ao ativar novamente, o número de usos com efeito é atualizado.",
+            "Lore": "A estrada é longa e sem fim, e ela caminha por ela, observando as estrelas que brilham e se apagam sem cessar, girando entre o amanhecer e o anoitecer;\nE aquilo chamado \"destino\" não pode ser visto nem tocado; ainda assim, é tão inegável e imutável;\n\"O Elio me fez acreditar que, neste mundo, não existe verdadeiro livre-arbítrio, e que escolher não passa de esgotar todas as possibilidades.\"\n\"O destino pode ter mil faces, mas por que... mostra apenas uma para nós?\""
+        }
+    },
+    "CoreSkill": {
+        "UniqueSkill": {
+            "Title": "Passiva Principal: Sonata Final",
+            "DescriptionByLevel": {
+                "1": "A Proficiência de Anomalia de Kafka aumenta em <color=#2BAD00>45</color> acúmulo(s). Ao usar Ataque Especial Reforçado: Caçada Noturna — Recitativa ou Ataque Especial Reforçado: Caçada Noturna — Ária, recupera 15 acúmulo(s) de <color=#FFFFFF>Apresentação Improvisada</color>. O limite de <color=#FFFFFF>Apresentação Improvisada</color> é de 120 acúmulos.\nQuando um inimigo sob Anomalia de Atributo realiza um ataque, ativa <color=#FFFFFF>Relâmpago</color> 1 vez, causando 3% do dano do efeito original de <color=#FFFFFF>Disfunção</color> e Dano bônus equivalente a <color=#2BAD00>232%</color> da Proficiência de Anomalia de Kafka. Cada inimigo só pode ativar esse efeito 1 vez a cada 10 segundo(s).\nTodo Dano causado por <color=#FFFFFF>Relâmpago</color> de Kafka é considerado dano de <color=#FFFFFF>Disfunção</color>. Quando <color=#FFFFFF>Relâmpago</color> é ativado, o dano é registrado e ricocheteia até 3 vezes entre os inimigos próximos. A cada Ricochete, causa dano de <color=#FFFFFF>Disfunção</color> reduzido em 50% em relação ao golpe anterior.\nQuando qualquer personagem da equipe causa Dano de Disfunção, se o alvo não estiver em Atordoamento, esse dano de Disfunção obtém um bônus especial de <color=#2BAD00>18%</color> no Multiplicador de Dano de Atordoamento;\nSe o alvo já estiver em Atordoamento e o Multiplicador de Dano de Atordoamento atual não for superior a <color=#2BAD00>{CAL:0.18+1,100,2}%</color>, o Multiplicador de Dano de Atordoamento desse dano de Disfunção será considerado como <color=#2BAD00>{CAL:0.18+1,100,2}%</color>.",
+                "2": "A Proficiência de Anomalia de Kafka aumenta em <color=#2BAD00>53</color> acúmulo(s). Ao usar Ataque Especial Reforçado: Caçada Noturna — Recitativa ou Ataque Especial Reforçado: Caçada Noturna — Ária, recupera 15 acúmulo(s) de <color=#FFFFFF>Apresentação Improvisada</color>. O limite de <color=#FFFFFF>Apresentação Improvisada</color> é de 120 acúmulos.\nQuando um inimigo sob Anomalia de Atributo realiza um ataque, ativa <color=#FFFFFF>Relâmpago</color> 1 vez, causando 3% do dano do efeito original de <color=#FFFFFF>Disfunção</color> e Dano bônus equivalente a <color=#2BAD00>270%</color> da Proficiência de Anomalia de Kafka. Cada inimigo só pode ativar esse efeito 1 vez a cada 10 segundo(s).\nTodo Dano causado por <color=#FFFFFF>Relâmpago</color> de Kafka é considerado dano de <color=#FFFFFF>Disfunção</color>. Quando <color=#FFFFFF>Relâmpago</color> é ativado, o dano é registrado e ricocheteia até 3 vezes entre os inimigos próximos. A cada Ricochete, causa dano de <color=#FFFFFF>Disfunção</color> reduzido em 50% em relação ao golpe anterior.\nQuando qualquer personagem da equipe causa Dano de Disfunção, se o alvo não estiver em Atordoamento, esse dano de Disfunção obtém um bônus especial de <color=#2BAD00>20%</color> no Multiplicador de Dano de Atordoamento;\nSe o alvo já estiver em Atordoamento e o Multiplicador de Dano de Atordoamento atual não for superior a <color=#2BAD00>{CAL:0.2+1,100,2}%</color>, o Multiplicador de Dano de Atordoamento desse dano de Disfunção será considerado como <color=#2BAD00>{CAL:0.2+1,100,2}%</color>.",
+                "3": "A Proficiência de Anomalia de Kafka aumenta em <color=#2BAD00>60</color> acúmulo(s). Ao usar Ataque Especial Reforçado: Caçada Noturna — Recitativa ou Ataque Especial Reforçado: Caçada Noturna — Ária, recupera 15 acúmulo(s) de <color=#FFFFFF>Apresentação Improvisada</color>. O limite de <color=#FFFFFF>Apresentação Improvisada</color> é de 120 acúmulos.\nQuando um inimigo sob Anomalia de Atributo realiza um ataque, ativa <color=#FFFFFF>Relâmpago</color> 1 vez, causando 3% do dano do efeito original de <color=#FFFFFF>Disfunção</color> e Dano bônus equivalente a <color=#2BAD00>308%</color> da Proficiência de Anomalia de Kafka. Cada inimigo só pode ativar esse efeito 1 vez a cada 10 segundo(s).\nTodo Dano causado por <color=#FFFFFF>Relâmpago</color> de Kafka é considerado dano de <color=#FFFFFF>Disfunção</color>. Quando <color=#FFFFFF>Relâmpago</color> é ativado, o dano é registrado e ricocheteia até 3 vezes entre os inimigos próximos. A cada Ricochete, causa dano de <color=#FFFFFF>Disfunção</color> reduzido em 50% em relação ao golpe anterior.\nQuando qualquer personagem da equipe causa Dano de Disfunção, se o alvo não estiver em Atordoamento, esse dano de Disfunção obtém um bônus especial de <color=#2BAD00>23%</color> no Multiplicador de Dano de Atordoamento;\nSe o alvo já estiver em Atordoamento e o Multiplicador de Dano de Atordoamento atual não for superior a <color=#2BAD00>{CAL:0.23+1,100,2}%</color>, o Multiplicador de Dano de Atordoamento desse dano de Disfunção será considerado como <color=#2BAD00>{CAL:0.23+1,100,2}%</color>.",
+                "4": "A Proficiência de Anomalia de Kafka aumenta em <color=#2BAD00>68</color> acúmulo(s). Ao usar Ataque Especial Reforçado: Caçada Noturna — Recitativa ou Ataque Especial Reforçado: Caçada Noturna — Ária, recupera 15 acúmulo(s) de <color=#FFFFFF>Apresentação Improvisada</color>. O limite de <color=#FFFFFF>Apresentação Improvisada</color> é de 120 acúmulos.\nQuando um inimigo sob Anomalia de Atributo realiza um ataque, ativa <color=#FFFFFF>Relâmpago</color> 1 vez, causando 3% do dano do efeito original de <color=#FFFFFF>Disfunção</color> e Dano bônus equivalente a <color=#2BAD00>346%</color> da Proficiência de Anomalia de Kafka. Cada inimigo só pode ativar esse efeito 1 vez a cada 10 segundo(s).\nTodo Dano causado por <color=#FFFFFF>Relâmpago</color> de Kafka é considerado dano de <color=#FFFFFF>Disfunção</color>. Quando <color=#FFFFFF>Relâmpago</color> é ativado, o dano é registrado e ricocheteia até 3 vezes entre os inimigos próximos. A cada Ricochete, causa dano de <color=#FFFFFF>Disfunção</color> reduzido em 50% em relação ao golpe anterior.\nQuando qualquer personagem da equipe causa Dano de Disfunção, se o alvo não estiver em Atordoamento, esse dano de Disfunção obtém um bônus especial de <color=#2BAD00>26%</color> no Multiplicador de Dano de Atordoamento;\nSe o alvo já estiver em Atordoamento e o Multiplicador de Dano de Atordoamento atual não for superior a <color=#2BAD00>{CAL:0.26+1,100,2}%</color>, o Multiplicador de Dano de Atordoamento desse dano de Disfunção será considerado como <color=#2BAD00>{CAL:0.26+1,100,2}%</color>.",
+                "5": "A Proficiência de Anomalia de Kafka aumenta em <color=#2BAD00>75</color> acúmulo(s). Ao usar Ataque Especial Reforçado: Caçada Noturna — Recitativa ou Ataque Especial Reforçado: Caçada Noturna — Ária, recupera 15 acúmulo(s) de <color=#FFFFFF>Apresentação Improvisada</color>. O limite de <color=#FFFFFF>Apresentação Improvisada</color> é de 120 acúmulos.\nQuando um inimigo sob Anomalia de Atributo realiza um ataque, ativa <color=#FFFFFF>Relâmpago</color> 1 vez, causando 3% do dano do efeito original de <color=#FFFFFF>Disfunção</color> e Dano bônus equivalente a <color=#2BAD00>384%</color> da Proficiência de Anomalia de Kafka. Cada inimigo só pode ativar esse efeito 1 vez a cada 10 segundo(s).\nTodo Dano causado por <color=#FFFFFF>Relâmpago</color> de Kafka é considerado dano de <color=#FFFFFF>Disfunção</color>. Quando <color=#FFFFFF>Relâmpago</color> é ativado, o dano é registrado e ricocheteia até 3 vezes entre os inimigos próximos. A cada Ricochete, causa dano de <color=#FFFFFF>Disfunção</color> reduzido em 50% em relação ao golpe anterior.\nQuando qualquer personagem da equipe causa Dano de Disfunção, se o alvo não estiver em Atordoamento, esse dano de Disfunção obtém um bônus especial de <color=#2BAD00>29%</color> no Multiplicador de Dano de Atordoamento;\nSe o alvo já estiver em Atordoamento e o Multiplicador de Dano de Atordoamento atual não for superior a <color=#2BAD00>{CAL:0.29+1,100,2}%</color>, o Multiplicador de Dano de Atordoamento desse dano de Disfunção será considerado como <color=#2BAD00>{CAL:0.29+1,100,2}%</color>.",
+                "6": "A Proficiência de Anomalia de Kafka aumenta em <color=#2BAD00>83</color> acúmulo(s). Ao usar Ataque Especial Reforçado: Caçada Noturna — Recitativa ou Ataque Especial Reforçado: Caçada Noturna — Ária, recupera 15 acúmulo(s) de <color=#FFFFFF>Apresentação Improvisada</color>. O limite de <color=#FFFFFF>Apresentação Improvisada</color> é de 120 acúmulos.\nQuando um inimigo sob Anomalia de Atributo realiza um ataque, ativa <color=#FFFFFF>Relâmpago</color> 1 vez, causando 3% do dano do efeito original de <color=#FFFFFF>Disfunção</color> e Dano bônus equivalente a <color=#2BAD00>422%</color> da Proficiência de Anomalia de Kafka. Cada inimigo só pode ativar esse efeito 1 vez a cada 10 segundo(s).\nTodo Dano causado por <color=#FFFFFF>Relâmpago</color> de Kafka é considerado dano de <color=#FFFFFF>Disfunção</color>. Quando <color=#FFFFFF>Relâmpago</color> é ativado, o dano é registrado e ricocheteia até 3 vezes entre os inimigos próximos. A cada Ricochete, causa dano de <color=#FFFFFF>Disfunção</color> reduzido em 50% em relação ao golpe anterior.\nQuando qualquer personagem da equipe causa Dano de Disfunção, se o alvo não estiver em Atordoamento, esse dano de Disfunção obtém um bônus especial de <color=#2BAD00>32%</color> no Multiplicador de Dano de Atordoamento;\nSe o alvo já estiver em Atordoamento e o Multiplicador de Dano de Atordoamento atual não for superior a <color=#2BAD00>{CAL:0.32+1,100,2}%</color>, o Multiplicador de Dano de Atordoamento desse dano de Disfunção será considerado como <color=#2BAD00>{CAL:0.32+1,100,2}%</color>.",
+                "7": "A Proficiência de Anomalia de Kafka aumenta em <color=#2BAD00>90</color> acúmulo(s). Ao usar Ataque Especial Reforçado: Caçada Noturna — Recitativa ou Ataque Especial Reforçado: Caçada Noturna — Ária, recupera 15 acúmulo(s) de <color=#FFFFFF>Apresentação Improvisada</color>. O limite de <color=#FFFFFF>Apresentação Improvisada</color> é de 120 acúmulos.\nQuando um inimigo sob Anomalia de Atributo realiza um ataque, ativa <color=#FFFFFF>Relâmpago</color> 1 vez, causando 3% do dano do efeito original de <color=#FFFFFF>Disfunção</color> e Dano bônus equivalente a <color=#2BAD00>460%</color> da Proficiência de Anomalia de Kafka. Cada inimigo só pode ativar esse efeito 1 vez a cada 10 segundo(s).\nTodo Dano causado por <color=#FFFFFF>Relâmpago</color> de Kafka é considerado dano de <color=#FFFFFF>Disfunção</color>. Quando <color=#FFFFFF>Relâmpago</color> é ativado, o dano é registrado e ricocheteia até 3 vezes entre os inimigos próximos. A cada Ricochete, causa dano de <color=#FFFFFF>Disfunção</color> reduzido em 50% em relação ao golpe anterior.\nQuando qualquer personagem da equipe causa Dano de Disfunção, se o alvo não estiver em Atordoamento, esse dano de Disfunção obtém um bônus especial de <color=#2BAD00>35%</color> no Multiplicador de Dano de Atordoamento;\nSe o alvo já estiver em Atordoamento e o Multiplicador de Dano de Atordoamento atual não for superior a <color=#2BAD00>{CAL:0.35+1,100,2}%</color>, o Multiplicador de Dano de Atordoamento desse dano de Disfunção será considerado como <color=#2BAD00>{CAL:0.35+1,100,2}%</color>."
+            }
+        },
+        "MathSkill": {
+            "Title": "Habilidade Extra: Misericórdia Não É Perdão",
+            "Description": "Quando há outro personagem de <color=#FFFFFF>Assistência</color> ou <color=#FFFFFF>Anômalo</color> na equipe:\nQuando Kafka aplica o efeito de <color=#2EB6FF>Choque</color> a um inimigo, a duração do efeito aumenta 3s. A duração máxima da <color=#2EB6FF>Anomalia de Atributo Elétrico</color> aumentada pelo Ataque Básico: Eco Dissonante pode chegar até um novo máximo de 13s.\nAo entrar em combate ou quando outro membro da equipe aplica uma Anomalia de Atributo a um inimigo, se a Recuperação de Energia inicial de Kafka ultrapassar 1,2, sua Maestria de Anomalia aumenta 10 para cada 0,12 da Recuperação de Energia inicial acima desse limite, até um aumento máximo de 140. Esse efeito dura 30s e ativações repetidas reiniciam a duração."
+        },
+        "AwakenAbility": {},
+        "BaseProps": [
+            {
+                "31201": 0,
+                "12101": 0
+            },
+            {
+                "31201": 18,
+                "12101": 0
+            },
+            {
+                "31201": 18,
+                "12101": 25
+            },
+            {
+                "31201": 36,
+                "12101": 25
+            },
+            {
+                "31201": 36,
+                "12101": 50
+            },
+            {
+                "31201": 54,
+                "12101": 50
+            },
+            {
+                "31201": 54,
+                "12101": 75
+            }
+        ]
+    },
+    "Terms": {
+        "1000050": {
+            "Title": "Relâmpago",
+            "Description": "Quando o 4º golpe do <color=#FFFFFF>Ataque Básico</color> ou o <color=#FFFFFF>golpe final</color> do <color=#FFFFFF>Ataque Especial Reforçado: Caçada Noturna — Recitativa</color> atingem um inimigo afetado por Anomalia de Atributo, ou quando um inimigo afetado por Anomalia de Atributo ataca, ativa <color=#FFFFFF>Relâmpago</color>.\n<color=#FFFFFF>Relâmpago</color> causa dano de <color=#FFFFFF>Disfunção</color> equivalente a um multiplicador da Proficiência de Anomalia de Kafka e pode ricochetear em inimigos próximos até 3 vezes, com o dano diminuindo a cada ricochete.",
+            "Source": "Passiva Principal: Sonata Final"
+        },
+        "1000044": {
+            "Title": "Apresentação Improvisada",
+            "Description": "Kafka obtém <color=#FFFFFF>Apresentação Improvisada</color> ao usar o <color=#FFFFFF>Ataque Especial Reforçado</color>.\n<color=#FFFFFF>Apresentação Improvisada</color> acumula até 120 acúmulos. Ao atingir 90 acúmulos, mantenha pressionado <IconMap:Icon_Normal> para consumir 90 acúmulos do recurso e usar o <color=#FFFFFF>Ataque Básico: Eco Dissonante</color>.",
+            "Source": "Passiva Principal: Sonata Final"
+        },
+        "1000045": {
+            "Title": "Prelúdio da Caçada",
+            "Description": "Após ativar o <color=#FFFFFF>Ataque Especial: Caçada Noturna</color>, Kafka entra em <color=#FFFFFF>Prelúdio da Caçada</color>.\nPressione <IconMap:Icon_Normal> para ativar o <color=#FFFFFF>Ataque Especial Reforçado: Caçada Noturna — Recitativa</color>.\nPressione <IconMap:Icon_SpecialReady> para ativar o <color=#FFFFFF>Ataque Especial Reforçado: Caçada Noturna — Ária</color>.\nPressione <IconMap:Icon_Evade> para sair desse estado.",
+            "Source": "Ataque Especial: Caçada Noturna — Delírio"
+        }
+    },
+    "SkillDescriptions": {
+        "0": {
+            "165100001": {
+                "Title": "Ataque Básico: Tormento",
+                "Description": "Pressione <IconMap:Icon_Normal> para ativar:\nRealiza até 4 golpes à frente, causando <color=#2EB6FF>Dano Elétrico</color>.\nQuando o golpe final do 4º golpe atinge um inimigo afetado por Anomalia de Atributo, ativa <Term:1000050></Term> 1 vez, causando 1% do dano do efeito original de <color=#FFFFFF>Disfunção</color> e dano adicional equivalente a <color=#2BAD00>{CAL:110+AvatarSkillLevel(0)*10,1,2}%</color> da Proficiência de Anomalia de Kafka.\nDurante o 3º e o 4º golpes, o Nv. de Anti-interrupção aumenta."
+            },
+            "165100002": {
+                "Title": "Ataque Básico: Eco Dissonante",
+                "Description": "Com 90 ou mais acúmulos de <Term:1000044></Term>, mantenha <IconMap:Icon_Normal> pressionado para consumir 90 acúmulos de <color=#FFFFFF>Apresentação Improvisada</color> para ativar:\nCausa alto <color=#2EB6FF>Dano Elétrico</color> aos inimigos na área à frente.\nQuando o Golpe Final da habilidade atinge um inimigo sob <color=#2EB6FF>Anomalia de Atributo Elétrico</color>, não ativa uma nova Anomalia de Atributo e prolonga a duração da <color=#2EB6FF>Anomalia de Atributo Elétrico</color> por 3s, até um máximo de 10s.\nQuando o Golpe Final da habilidade atinge um inimigo sob Anomalia de Atributo, ativa o efeito especial de <color=#FFFFFF>Disfunção</color>, <color=#FFFFFF>Disfunção de Polaridade</color>, causando ao alvo 25% do dano do efeito original de <color=#FFFFFF>Disfunção</color> e dano adicional equivalente a <color=#2BAD00>{CAL:14.2+AvatarSkillLevel(0)*1.15,100,2}%</color> da Proficiência de Anomalia de Kafka. A <color=#FFFFFF>Disfunção de Polaridade</color> não remove a Anomalia de Atributo do alvo.\nA personagem fica invulnerável ao usar esta habilidade."
+            },
+            "165100015": {
+                "Title": "Ataque Básico: Tormento"
+            },
+            "165100016": {
+                "Description": "Multiplicador de Dano de 1º Golpe",
+                "Param": "{Skill:1651001, Prop:1001}"
+            },
+            "165100017": {
+                "Description": "Multiplicador de Dano de 2º Golpe",
+                "Param": "{Skill:1651002, Prop:1001}"
+            },
+            "165100018": {
+                "Description": "Multiplicador de Dano de 3º Golpe",
+                "Param": "{Skill:1651003, Prop:1001}"
+            },
+            "165100019": {
+                "Description": "Multiplicador de Dano de 4º Golpe",
+                "Param": "{Skill:1651004, Prop:1001}"
+            },
+            "165100020": {
+                "Description": "Multiplicador de Atordoamento de 1º Golpe",
+                "Param": "{Skill:1651001, Prop:1002}"
+            },
+            "165100021": {
+                "Description": "Multiplicador de Atordoamento de 2º Golpe",
+                "Param": "{Skill:1651002, Prop:1002}"
+            },
+            "165100022": {
+                "Description": "Multiplicador de Atordoamento de 3º Golpe",
+                "Param": "{Skill:1651003, Prop:1002}"
+            },
+            "165100023": {
+                "Description": "Multiplicador de Atordoamento de 4º Golpe",
+                "Param": "{Skill:1651004, Prop:1002}"
+            },
+            "165100024": {
+                "Description": "Bônus de Multiplicador de Dano",
+                "Param": "{CAL:110+AvatarSkillLevel(0)*10,1,2}%"
+            },
+            "165100025": {
+                "Title": "Ataque Básico: Eco Dissonante"
+            },
+            "165100026": {
+                "Description": "Multiplicador de Dano",
+                "Param": "{Skill:1651005, Prop:1001}"
+            },
+            "165100027": {
+                "Description": "Multiplicador de Atordoamento",
+                "Param": "{Skill:1651005, Prop:1002}"
+            },
+            "165100028": {
+                "Description": "Bônus de Multiplicador de Dano",
+                "Param": "{CAL:14.2+AvatarSkillLevel(0)*1.15,100,2}%"
+            }
+        },
+        "1": {
+            "165100003": {
+                "Title": "Ataque Especial: Caçada Noturna",
+                "Description": "Pressione <IconMap:Icon_Special> para ativar:\nExecuta um corte à frente, causando <color=#2EB6FF>Dano Elétrico</color>.\nDurante sua execução, o nível de Anti-Interrupção aumenta."
+            },
+            "165100004": {
+                "Title": "Ataque Especial: Caçada Noturna — Delírio",
+                "Description": "Com energia suficiente, toque em <IconMap:Icon_SpecialReady> para ativar:\nDesfere um corte para a frente, causando <color=#2EB6FF>Dano Elétrico</color>.\nEntra em Prelúdio da Caçada. Durante o Prelúdio da Caçada, é possível usar em sequência o <color=#FFFFFF>Ataque Especial Reforçado: Caçada Noturna — Recitativa</color> ou o <color=#FFFFFF>Ataque Especial Reforçado: Caçada Noturna — Ária</color>.\nDurante o Prelúdio da Caçada, pressione <IconMap:Icon_Evade> ou aguarde um tempo para sair do Prelúdio da Caçada. Kafka consome 20 de Energia se sair dessa forma sem ter usado nenhum Ataque Especial Reforçado na rodada.\nA personagem fica invulnerável ao usar esta habilidade."
+            },
+            "165100005": {
+                "Title": "Ataque Especial Reforçado: Caçada Noturna — Recitativa",
+                "Description": "No estado de <Term:1000045></Term>, pressione <IconMap:Icon_Normal> para ativar:\nConsome Energia e realiza um corte à frente, causando <color=#2EB6FF>Dano Elétrico</color>.\nCada rodada de Prelúdio da Caçada permite ativar até 3 rodadas consecutivas de Ataque Especial Reforçado. Ao manter pressionado, antecipa a execução da última rodada do Ataque Especial Reforçado: Caçada Noturna — Recitativa.\nQuando o golpe final do ataque atinge um inimigo afetado por Anomalia de Atributo, ativa <Term:1000050></Term> 1 vez, causando 15% do dano do efeito original de <color=#FFFFFF>Disfunção</color> e dano bônus equivalente a <color=#2BAD00>{CAL:1040+AvatarSkillLevel(1)*80,1,2}%</color> da Proficiência de Anomalia de Kafka.\nQuando o golpe final do ataque atinge um inimigo afetado por <color=#2EB6FF>Anomalia de Atributo Elétrico</color>, não ativa Anomalia de Atributo.\nA personagem fica invulnerável ao usar esta habilidade."
+            },
+            "165100006": {
+                "Title": "Ataque Especial Reforçado: Caçada Noturna — Ária",
+                "Description": "No estado de <Term:1000045></Term>, pressione <IconMap:Icon_SpecialReady> para ativar:\nConsome Energia e dispara à frente, causando <color=#2EB6FF>Dano Elétrico</color>.\nA cada rodada de Prelúdio da Caçada, é possível ativar até 3 rodadas consecutivas do Ataque Especial Reforçado. Ao manter pressionado, ativa antecipadamente a última rodada de Ataque Especial Reforçado: Caçada Noturna — Ária.\nAo atingir um inimigo que não esteja afetado por <color=#2EB6FF>Anomalia de Atributo Elétrico</color>, a Taxa de Amplificação de Anomalia aumenta 50%.\nA personagem fica invulnerável ao usar esta habilidade."
+            },
+            "165100029": {
+                "Title": "Ataque Especial: Caçada Noturna"
+            },
+            "165100030": {
+                "Description": "Multiplicador de Dano",
+                "Param": "{Skill:1651006, Prop:1001}"
+            },
+            "165100031": {
+                "Description": "Multiplicador de Atordoamento",
+                "Param": "{Skill:1651006, Prop:1002}"
+            },
+            "165100032": {
+                "Title": "Ataque Especial: Caçada Noturna — Delírio"
+            },
+            "165100033": {
+                "Description": "Multiplicador de Dano",
+                "Param": "{Skill:1651007, Prop:1001}"
+            },
+            "165100034": {
+                "Description": "Multiplicador de Atordoamento",
+                "Param": "{Skill:1651007, Prop:1002}"
+            },
+            "165100035": {
+                "Title": "Ataque Especial Reforçado: Caçada Noturna — Recitativa"
+            },
+            "165100036": {
+                "Description": "Multiplicador de Dano",
+                "Param": "{Skill:1651008, Prop:1001}"
+            },
+            "165100037": {
+                "Description": "Multiplicador de Atordoamento",
+                "Param": "{Skill:1651008, Prop:1002}"
+            },
+            "165100038": {
+                "Description": "Multiplicador de Dano da Última Rodada",
+                "Param": "{{Skill:1651008, Prop:1001} + {Skill:1651019, Prop:1001}}"
+            },
+            "165100039": {
+                "Description": "Multiplicador de Atordoamento da Última Rodada",
+                "Param": "{{Skill:1651008, Prop:1002} + {Skill:1651019, Prop:1002}}"
+            },
+            "165100040": {
+                "Description": "Consumo de Energia de Caçada Noturna — Recitativa",
+                "Param": "20"
+            },
+            "165100041": {
+                "Description": "Bônus de Multiplicador de Dano",
+                "Param": "{CAL:1040+AvatarSkillLevel(1)*80,1,2}%"
+            },
+            "165100042": {
+                "Title": "Ataque Especial Reforçado: Caçada Noturna — Ária"
+            },
+            "165100043": {
+                "Description": "Multiplicador de Dano",
+                "Param": "{Skill:1651009, Prop:1001}"
+            },
+            "165100044": {
+                "Description": "Multiplicador de Atordoamento",
+                "Param": "{Skill:1651009, Prop:1002}"
+            },
+            "165100045": {
+                "Description": "Multiplicador de Dano da Última Rodada",
+                "Param": "{{Skill:1651009, Prop:1001} + {Skill:1651020, Prop:1001}}"
+            },
+            "165100046": {
+                "Description": "Multiplicador de Atordoamento da Última Rodada",
+                "Param": "{{Skill:1651009, Prop:1002} + {Skill:1651020, Prop:1002}}"
+            },
+            "165100047": {
+                "Description": "Consumo de Energia de Caçada Noturna — Ária",
+                "Param": "20"
+            }
+        },
+        "2": {
+            "165100007": {
+                "Title": "Esquiva: Perseguição das Sombras",
+                "Description": "Pressione <IconMap:Icon_Evade> para ativar:\nUma esquiva rápida.\nA personagem fica invulnerável ao usar esta habilidade."
+            },
+            "165100008": {
+                "Title": "Ataque Rápido: Saque",
+                "Description": "Pressione <IconMap:Icon_Normal> durante uma Esquiva para ativar:\nExecuta um ataque à frente, causando <color=#2EB6FF>Dano Elétrico</color>."
+            },
+            "165100009": {
+                "Title": "Contraesquiva: Efêmero",
+                "Description": "Pressione <IconMap:Icon_Normal> durante uma <color=#FFFFFF>Esquiva Perfeita</color> para ativar:\nExecuta um corte rápido à frente, causando <color=#2EB6FF>Dano Elétrico</color>.\nA personagem fica invulnerável ao usar esta habilidade."
+            },
+            "165100048": {
+                "Title": "Ataque Rápido: Saque"
+            },
+            "165100049": {
+                "Description": "Multiplicador de Dano",
+                "Param": "{Skill:1651010, Prop:1001}"
+            },
+            "165100050": {
+                "Description": "Multiplicador de Atordoamento",
+                "Param": "{Skill:1651010, Prop:1002}"
+            },
+            "165100051": {
+                "Title": "Contraesquiva: Efêmero"
+            },
+            "165100052": {
+                "Description": "Multiplicador de Dano",
+                "Param": "{Skill:1651011, Prop:1001}"
+            },
+            "165100053": {
+                "Description": "Multiplicador de Atordoamento",
+                "Param": "{Skill:1651011, Prop:1002}"
+            }
+        },
+        "3": {
+            "165100010": {
+                "Title": "Ataque em Cadeia: Concerto ao Luar",
+                "Description": "Ao ativar um <color=#FFFFFF>Ataque em Cadeia</color>, selecione a personagem para ativar:\nExecuta uma série de golpes à frente, causando <color=#2EB6FF>Dano Elétrico</color> massivo.\nA personagem fica invulnerável ao usar esta habilidade."
+            },
+            "165100011": {
+                "Title": "Supremo: Réquiem de Ontem",
+                "Description": "Quando o Índice de dB estiver no <color=#FFFFFF>Máximo</color>, pressione <IconMap:Icon_UltimateReady> para ativar:\nCria uma grande explosão à frente, causando <color=#2EB6FF>Dano Elétrico</color> massivo.\nQuando o golpe final desta habilidade atinge um inimigo afetado por Anomalia de Atributo, ativa um efeito especial de <color=#FFFFFF>Disfunção</color> chamado <color=#FFFFFF>Disfunção de Polaridade</color>, que causa dano equivalente a 25% do efeito de <color=#FFFFFF>Disfunção</color> original e <color=#2BAD00>{CAL:14.2+AvatarSkillLevel(3)*1.15,100,2}%</color> da Proficiência de Anomalia de Kafka como dano adicional. A <color=#FFFFFF>Disfunção de Polaridade</color> não remove a Anomalia de Atributo do alvo.\nA personagem fica invulnerável ao usar esta habilidade."
+            },
+            "165100054": {
+                "Title": "Ataque em Cadeia: Concerto ao Luar"
+            },
+            "165100055": {
+                "Description": "Multiplicador de Dano",
+                "Param": "{Skill:1651012, Prop:1001}"
+            },
+            "165100056": {
+                "Description": "Multiplicador de Atordoamento",
+                "Param": "{Skill:1651012, Prop:1002}"
+            },
+            "165100057": {
+                "Title": "Supremo: Réquiem de Ontem"
+            },
+            "165100058": {
+                "Description": "Multiplicador de Dano",
+                "Param": "{Skill:1651013, Prop:1001}"
+            },
+            "165100059": {
+                "Description": "Multiplicador de Atordoamento",
+                "Param": "{Skill:1651013, Prop:1002}"
+            },
+            "165100060": {
+                "Description": "Bônus de Multiplicador de Dano",
+                "Param": "{CAL:14.2+AvatarSkillLevel(3)*1.15,100,2}%"
+            }
+        },
+        "6": {
+            "165100012": {
+                "Title": "Assistência Reativa: Carícia",
+                "Description": "Quando o personagem ativo é lançado para o alto, pressione <IconMap:Icon_Switch> para ativar:\nDesfere um corte rápido à frente, causando <color=#2EB6FF>Dano Elétrico</color>.\nA personagem fica invulnerável ao usar esta habilidade."
+            },
+            "165100013": {
+                "Title": "Assistência Defensiva: Dominação",
+                "Description": "Quando o personagem em campo está prestes a sofrer um ataque, pressione <IconMap:Icon_Switch> para ativar:\nBloqueia o ataque inimigo, causando muito Atordoamento.\nA personagem fica invulnerável ao usar esta habilidade."
+            },
+            "165100014": {
+                "Title": "Assistência Imediata: Monólogo",
+                "Description": "Pressione <IconMap:Icon_Normal> após uma <color=#FFFFFF>Assistência Defensiva</color> para ativar:\nDispara ao redor dos inimigos e, em seguida, executa um corte final, causando <color=#2EB6FF>Dano Elétrico</color>.\nA personagem fica invulnerável ao usar esta habilidade."
+            },
+            "165100061": {
+                "Title": "Assistência Reativa: Carícia"
+            },
+            "165100062": {
+                "Description": "Multiplicador de Dano",
+                "Param": "{Skill:1651014, Prop:1001}"
+            },
+            "165100063": {
+                "Description": "Multiplicador de Atordoamento",
+                "Param": "{Skill:1651014, Prop:1002}"
+            },
+            "165100064": {
+                "Title": "Assistência Defensiva: Dominação"
+            },
+            "165100065": {
+                "Description": "Multiplicador de Atordoamento de Defensiva Leve",
+                "Param": "{Skill:1651015, Prop:1002}"
+            },
+            "165100066": {
+                "Description": "Multiplicador de Atordoamento de Defensiva Pesada",
+                "Param": "{Skill:1651016, Prop:1002}"
+            },
+            "165100067": {
+                "Description": "Multiplicador de Atordoamento de Defensiva em Cadeia",
+                "Param": "{Skill:1651017, Prop:1002}"
+            },
+            "165100068": {
+                "Title": "Assistência Imediata: Monólogo"
+            },
+            "165100069": {
+                "Description": "Multiplicador de Dano",
+                "Param": "{Skill:1651018, Prop:1001}"
+            },
+            "165100070": {
+                "Description": "Multiplicador de Atordoamento",
+                "Param": "{Skill:1651018, Prop:1002}"
+            }
+        }
+    },
+    "Skills": {
+        "1651001": {
+            "DamageValue": 7010,
+            "DamageGrowth": 640,
+            "DazeValue": 3860,
+            "DazeGrowth": 180
+        },
+        "1651002": {
+            "DamageValue": 8680,
+            "DamageGrowth": 790,
+            "DazeValue": 5390,
+            "DazeGrowth": 250
+        },
+        "1651003": {
+            "DamageValue": 15690,
+            "DamageGrowth": 1430,
+            "DazeValue": 9250,
+            "DazeGrowth": 430
+        },
+        "1651004": {
+            "DamageValue": 40830,
+            "DamageGrowth": 3720,
+            "DazeValue": 25150,
+            "DazeGrowth": 1150
+        },
+        "1651005": {
+            "DamageValue": 107340,
+            "DamageGrowth": 9760,
+            "DazeValue": 29340,
+            "DazeGrowth": 1340
+        },
+        "1651006": {
+            "DamageValue": 3270,
+            "DamageGrowth": 300,
+            "DazeValue": 2570,
+            "DazeGrowth": 120
+        },
+        "1651007": {
+            "DamageValue": 10270,
+            "DamageGrowth": 940,
+            "DazeValue": 5650,
+            "DazeGrowth": 260
+        },
+        "1651008": {
+            "DamageValue": 41900,
+            "DamageGrowth": 3810,
+            "DazeValue": 17990,
+            "DazeGrowth": 820
+        },
+        "1651009": {
+            "DamageValue": 23810,
+            "DamageGrowth": 2170,
+            "DazeValue": 18710,
+            "DazeGrowth": 860
+        },
+        "1651010": {
+            "DamageValue": 10040,
+            "DamageGrowth": 920,
+            "DazeValue": 3950,
+            "DazeGrowth": 180
+        },
+        "1651011": {
+            "DamageValue": 32510,
+            "DamageGrowth": 2960,
+            "DazeValue": 22190,
+            "DazeGrowth": 1010
+        },
+        "1651012": {
+            "DamageValue": 106950,
+            "DamageGrowth": 9730,
+            "DazeValue": 32830,
+            "DazeGrowth": 1500
+        },
+        "1651013": {
+            "DamageValue": 199510,
+            "DamageGrowth": 18140,
+            "DazeValue": 15410,
+            "DazeGrowth": 710
+        },
+        "1651014": {
+            "DamageValue": 7120,
+            "DamageGrowth": 650,
+            "DazeValue": 5600,
+            "DazeGrowth": 260
+        },
+        "1651015": {
+            "DamageValue": 0,
+            "DamageGrowth": 0,
+            "DazeValue": 24760,
+            "DazeGrowth": 1130
+        },
+        "1651016": {
+            "DamageValue": 0,
+            "DamageGrowth": 0,
+            "DazeValue": 29520,
+            "DazeGrowth": 1350
+        },
+        "1651017": {
+            "DamageValue": 0,
+            "DamageGrowth": 0,
+            "DazeValue": 11920,
+            "DazeGrowth": 550
+        },
+        "1651018": {
+            "DamageValue": 43320,
+            "DamageGrowth": 3940,
+            "DazeValue": 29430,
+            "DazeGrowth": 1340
+        },
+        "1651019": {
+            "DamageValue": 14290,
+            "DamageGrowth": 1300,
+            "DazeValue": 8580,
+            "DazeGrowth": 390
+        },
+        "1651020": {
+            "DamageValue": 13940,
+            "DamageGrowth": 1270,
+            "DazeValue": 10950,
+            "DazeGrowth": 500
+        }
+    }
+}

@@ -11,7 +11,7 @@
     "Talents": {
         "1": {
             "Title": "Spearhead Advance",
-            "Description": "When Caesar becomes the active character in combat, she instantly buffs all squad members with a <color=#FFFFFF>Radiant Aegis</color> shield. This effect can trigger once every 300s. While <color=#FFFFFF>Radiant Aegis</color> is active, enemies within a 5m radius of the shield bearer suffer a 15% All-Attribute RES reduction.",
+            "Description": "When Caesar becomes the active character in combat, she instantly buffs all squad members with a <color=#FFFFFF>Radiant Aegis</color> shield. This effect can trigger once every 300s. While <color=#FFFFFF>Radiant Aegis</color> is active, enemies within a 5m radius of the shield bearer suffer a 15% All-Attribute DMG RES reduction.",
             "Lore": "\"Big Daddy taught me that this is when you form a spearheaded formation with overwhelming force and strike at the enemy's weakest point—\"\n\"And I'll be leading the charge, of course!\""
         },
         "2": {
@@ -361,6 +361,10 @@
                 "Title": "Assist Follow-Up: Aiding Blade",
                 "Description": "Press <IconMap:Icon_Normal> after a <color=#FFFFFF>Defensive Assist</color> to activate:\nTosses the shield forward, unleashing a powerful spinning attack on enemies in front, followed by a slash that deals <color=#F0D12B>Physical DMG</color>.\nAfter activating the skill, press <IconMap:Icon_Special> or <IconMap:Icon_SpecialReady> to trigger a <color=#FFFFFF>Retaliation</color>, activating <color=#FFFFFF>Special Attack: Roaring Thrust</color> or <color=#FFFFFF>EX Special Attack: Overpowered Shield Bash</color>.\nCharacter is invulnerable while using this skill."
             },
+            "107100017": {
+                "Title": "Counter Assist: Bastion Suppression",
+                "Description": "When Caesar or the on-field character is about to be hit by certain enemies' Control Skills, press <IconMap:Icon_Switch> to activate:\nEngages the enemy in a power struggle. Win the struggle to neutralize the enemy's Control Skill and deal <color=#F0D12B>Physical DMG</color>.\nCharacter is invulnerable while using this skill.\nAfter using this skill, press <IconMap:Icon_Normal> to immediately launch <color=#FFFFFF>Assist Follow-Up: Aiding Blade</color>."
+            },
             "107110054": {
                 "Title": "Quick Assist: Lane Change"
             },
@@ -397,6 +401,17 @@
             "107110063": {
                 "Description": "Daze Multiplier",
                 "Param": "{Skill:1071024, Prop:1002}"
+            },
+            "107110064": {
+                "Title": "Counter Assist: Bastion Suppression"
+            },
+            "107110065": {
+                "Description": "DMG Multiplier",
+                "Param": "{Skill:1071025, Prop:1001}"
+            },
+            "107110066": {
+                "Description": "Daze Multiplier",
+                "Param": "{Skill:1071025, Prop:1002}"
             }
         }
     },
@@ -544,6 +559,12 @@
             "DamageGrowth": 3710,
             "DazeValue": 35630,
             "DazeGrowth": 1620
+        },
+        "1071025": {
+            "DamageValue": 92620,
+            "DamageGrowth": 8420,
+            "DazeValue": 72440,
+            "DazeGrowth": 3300
         }
     }
 }

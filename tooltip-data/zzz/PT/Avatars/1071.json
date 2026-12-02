@@ -11,7 +11,7 @@
     "Talents": {
         "1": {
             "Title": "Formação Ponta de Lança",
-            "Description": "Ao se tornar o personagem ativo em combate, Caesar concede imediatamente à equipe um <color=#FFFFFF>Escudo Glorioso</color>, que pode ser ativado uma vez a cada 300s. Enquanto o <color=#FFFFFF>Escudo Glorioso</color> estiver ativo, a Resistência a danos de todos os atributos dos inimigos dentro de um raio de 5 metros ao redor do portador reduz 15%.",
+            "Description": "Assim que fica ativa em combate, Caesar gera um <color=#FFFFFF>Escudo Glorioso</color> para toda a equipe, que pode ser ativado uma vez a cada 300s. Com o <color=#FFFFFF>Escudo Glorioso</color> ativo, a resistência a dano de todos os atributos dos inimigos em de um raio de 5 metros ao redor do portador diminui 15%.",
             "Lore": "\"O Paizão me ensinou que em momentos como esse, se deve usar uma formação de ponta de lança e atacar o ponto mais fraco do inimigo com o máximo de força...\"\n\"É claro que sou EU que vou na frente!\""
         },
         "2": {
@@ -361,6 +361,10 @@
                 "Title": "Assistência Imediata: Lança Assistente",
                 "Description": "Após ativar <color=#FFFFFF>Assistência Defensiva</color>, pressione <IconMap:Icon_Normal> para ativar.\nArremessa o escudo para realizar um forte ataque giratório contra os inimigos à frente, seguido por um corte que causa <color=#F0D12B>Dano Físico</color>.\nApós executar a habilidade, pressione <IconMap:Icon_Special> ou <IconMap:Icon_SpecialReady> para realizar um <color=#FFFFFF>Contra-Ataque Defensivo</color> e ativar <color=#FFFFFF>Ataque Especial: Estocada Estrondosa</color> ou <color=#FFFFFF>Ataque Especial Reforçado: Escudo Superpoderoso</color>.\nA personagem fica invulnerável ao usar esta habilidade."
             },
+            "107100017": {
+                "Title": "Contra-Assistência: Supressão de Bastião",
+                "Description": "Quando Caesar ou o personagem em combate está prestes a ser atingido por uma Técnica de Controle inimiga, pressione <IconMap:Icon_Switch> para ativar:\nEntra numa disputa de força com o alvo. Vença para neutralizar a Técnica de Controle do inimigo e causar <color=#F0D12B>Dano Físico</color>. A personagem fica invulnerável ao usar esta habilidade.\nApós usar a habilidade, pressione <IconMap:Icon_Normal> para lançar uma <color=#FFFFFF>Assistência Imediata: Lança Assistente</color> na sequência."
+            },
             "107110054": {
                 "Title": "Assistência Reativa: Mudança de Faixa"
             },
@@ -397,6 +401,17 @@
             "107110063": {
                 "Description": "Multiplicador de Atordoamento",
                 "Param": "{Skill:1071024, Prop:1002}"
+            },
+            "107110064": {
+                "Title": "Contra-Assistência: Supressão de Bastião"
+            },
+            "107110065": {
+                "Description": "Multiplicador de Dano",
+                "Param": "{Skill:1071025, Prop:1001}"
+            },
+            "107110066": {
+                "Description": "Multiplicador de Atordoamento",
+                "Param": "{Skill:1071025, Prop:1002}"
             }
         }
     },
@@ -544,6 +559,12 @@
             "DamageGrowth": 3710,
             "DazeValue": 35630,
             "DazeGrowth": 1620
+        },
+        "1071025": {
+            "DamageValue": 92620,
+            "DamageGrowth": 8420,
+            "DazeValue": 72440,
+            "DazeGrowth": 3300
         }
     }
 }

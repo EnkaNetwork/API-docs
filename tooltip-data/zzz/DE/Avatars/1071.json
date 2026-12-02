@@ -11,7 +11,7 @@
     "Talents": {
         "1": {
             "Title": "Verkeilter Vorstoß",
-            "Description": "Wenn Caesar während des Kampfs die aktuell gesteuerte Figur wird, gewährt sie allen Truppenmitgliedern sofort <color=#FFFFFF>Ägis des Ruhms</color>. Dieser Effekt kann nur einmal alle 300 s ausgelöst werden. Solange <color=#FFFFFF>Ägis des Ruhms</color> aktiv ist, erleiden Gegner innerhalb eines Radius von 5 m eine Verringerung des WDS für alle Attribute von 15 %.",
+            "Description": "Wenn Caesar während des Kampfs die aktuell gesteuerte Figur wird, gewährt sie allen Truppenmitgliedern sofort <color=#FFFFFF>Ägis des Ruhms</color>. Dieser Effekt kann nur einmal alle 300 s ausgelöst werden. Solange <color=#FFFFFF>Ägis des Ruhms</color> aktiv ist, erleiden Gegner innerhalb eines Radius von 5 m eine Verringerung des SCH-WDS gegen alle Attribute von 15 %.",
             "Lore": "„Big Daddy hat mir beigebracht, dass man in solchen Situationen eine keilartige Formation mit mächtigen Kämpfern bilden und die Schwachstelle des Gegners angreifen muss ...“\n„Ich führe die Formation natürlich von ganz vorn an!“"
         },
         "2": {
@@ -361,6 +361,10 @@
                 "Title": "Sukzessive Hilfe: Unterstützende Klinge",
                 "Description": "Drücke nach Auslösen einer <color=#FFFFFF>Defensivhilfe</color> <IconMap:Icon_Normal> zum Anwenden:\nWirft den Schild nach vorn und führt kraftvolle Wirbelangriffe gegen Gegner vor sich aus, führt dann einen Hieb aus und verursacht <color=#F0D12B>phys. SCH</color>.\nDrücke nach Anwenden der Fähigkeit <IconMap:Icon_Special> oder <IconMap:Icon_SpecialReady>, um den <color=#FFFFFF>Gegenschlag</color> auszulösen und den <color=#FFFFFF>Spezialangriff: Tosender Stoß</color> oder den <color=#FFFFFF>verstärkten Spezialangriff: Überwältigender Schildhieb</color> zu aktivieren.\nDie Figur ist beim Anwenden dieser Fähigkeit unverwundbar."
             },
+            "107100017": {
+                "Title": "Konterhilfe: Unterdrückungsbastion",
+                "Description": "Drücke, wenn Caesar oder die Figur auf dem Feld gleich von einem Kontrollangriff bestimmter Gegner getroffen wird, <IconMap:Icon_Switch> zum Anwenden:\nTritt dem Gegner in einem Kräftemessen gegenüber. Ist das Kräftemessen erfolgreich, wird der Kontrollangriff des Gegners abgewehrt und <color=#F0D12B>phys. SCH</color> verursacht.\nDie Figur ist beim Anwenden dieser Fähigkeit unverwundbar. Drücke nach Anwenden der Fähigkeit <IconMap:Icon_Normal>, um sofort im Anschluss <color=#FFFFFF>Sukzessive Hilfe: Unterstützende Klinge</color> anzuwenden."
+            },
             "107110054": {
                 "Title": "Schnelle Hilfe: Spurwechsel"
             },
@@ -397,6 +401,17 @@
             "107110063": {
                 "Description": "Benommenheit-Multiplikator",
                 "Param": "{Skill:1071024, Prop:1002}"
+            },
+            "107110064": {
+                "Title": "Konterhilfe: Unterdrückungsbastion"
+            },
+            "107110065": {
+                "Description": "SCH-Multiplikator",
+                "Param": "{Skill:1071025, Prop:1001}"
+            },
+            "107110066": {
+                "Description": "Benommenheit-Multiplikator",
+                "Param": "{Skill:1071025, Prop:1002}"
             }
         }
     },
@@ -544,6 +559,12 @@
             "DamageGrowth": 3710,
             "DazeValue": 35630,
             "DazeGrowth": 1620
+        },
+        "1071025": {
+            "DamageValue": 92620,
+            "DamageGrowth": 8420,
+            "DazeValue": 72440,
+            "DazeGrowth": 3300
         }
     }
 }
